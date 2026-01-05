@@ -1,0 +1,584 @@
+/*--------------------------------------------------------------------------
+TEMPLATE GOMEZ ABENTE by DOSS Estudio
+www.gomezabente.com.py
+Diseño: Diego Rodriguez
+Desarrollo: Kanvas Lab;
+----------------------------------------------------------------------------
+
+==========================================
+
+1. GLOBALES ------------------------------------
+	2. TOP -------------------------------------
+	3. MENU ------------------------------------
+	4. LEYENDAS HOME ---------------------------
+	5. MAPS ------------------------------------
+	6. CONTENEDOR RESTO INFO -------------------
+		1. SECCIONES ---------------------------
+		2. TITULOS -----------------------------
+		3. QUE HACEMOS -------------------------
+		4. CONTADOR ----------------------------
+		5. EMPRESA -----------------------------
+		6. PROYECTOS ---------------------------
+		7. FOUNDERS ----------------------------
+		8. CONTACTO ----------------------------
+		9. FOOTER ------------------------------ 
+		10. INTERNAS ---------------------------
+
+==========================================
+
+1. GLOBALES --------------------------------------------------------------*/
+
+@import url("../fonts/fonts.css");
+
+body{
+	font-family: 'MetaPro-Norm' !important;
+	background: #fff;
+	overflow-x: hidden;
+}
+
+a, a:hover, button, button:hover, :hover, img{
+	transition-duration: .3s;
+}
+
+h5, .h5 {
+    font-size: 18px;
+    line-height: 30px;
+    font-family: montserrat,sans-serif;
+    font-weight: 700;
+    color: #20202c;
+    font-style: normal;
+    margin-bottom: 20px !important;
+}
+
+.pd-100{
+	padding-top: 60px;
+}
+
+/* 2. TOP ----------------------------------------------------------------*/
+
+.no-gutters{
+	margin-left: 0;
+	margin-right: 0;
+}
+
+#home{
+	height: 685px;
+	position: fixed;
+	top: 0;
+	z-index: -1;
+	background: url('./img/retpo.jpg') no-repeat center top;
+	background-size: cover;
+}
+
+#clientes{
+	height: 400px;
+	background: url('./img/clientes.jpg') no-repeat center top;
+	background-size: cover;
+}
+
+a.logo{
+	position: absolute;
+	top: 0;
+	z-index: 1;
+	background: #62625f;
+	padding: 30px 10px;
+}
+
+.top-bar-adress{
+	background: #000;
+	color: #fff;
+}
+
+/* 3. MENU ---------------------------------------------------------------*/
+
+.navbar{
+	font-family: 'MetaPro';
+	font-weight: normal;
+	font-size: 20px;
+	text-transform: uppercase;
+}
+
+.navbar-light .navbar-toggler-icon{
+	margin: 10px 0 0;
+	background-image: none !important;
+}
+
+.navbar-light .navbar-toggler {
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+.navbar-light .navbar-nav .nav-item:first-child{
+	padding-left: 0;
+}
+
+.navbar-light .navbar-nav .nav-item:last-child{
+	padding-right: 0;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #fff !important;
+    padding: 8px;
+}
+
+/* 4. LEYENDAS HOME ------------------------------------------------------*/
+
+.legends{
+	font-family: "MetaPro";
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	color: #fff;
+}
+
+.span-position{
+	margin-top: -30px
+}
+
+.legends h1{
+	font-weight: 900;
+	font-size: 120px;
+}
+
+.legends h1 span.ch{
+	font-weight: 900;
+	font-size: 60px;
+}
+
+.legends h1 span{
+	font-weight: normal;
+	font-size: 25px;
+}
+
+/* 5. MAPS ---------------------------------------------------------------*/
+
+.maps{
+	max-width: 252px;
+	bottom: 50px !important;
+	left: 50px !important;
+}
+
+.maps button{
+	background: none;
+	border: none;
+}
+
+.maps button:hover{
+	cursor: pointer;
+}
+
+.maps button:focus, .maps button:active{
+	border: none;
+}
+
+/* 6. CONTENEDOR RESTO INFO ----------------------------------------------*/
+
+.resto{
+	position: absolute;
+    z-index: 2;
+    margin: 651px 0 0;
+}
+	
+/* 1. SECCIONES ----------------------------------------------------------*/
+
+/* 2. TITULOS ------------------------------------------------------------*/
+
+section{
+	background: #fff;
+	padding: 60px;
+}
+
+section h1.titulos{
+	color: #20202c;
+    font: 900 50px "MetaPro";
+    margin-bottom: 38px;
+}
+
+section h1.titulos:after{
+	content: '';
+    display: block;
+    width: 100%;
+    max-width: 70px;
+    margin: 23px 0 0;
+    border-bottom: 3px solid #dfa423;
+}
+
+section h2.subtitle{
+	font-size: 16px;
+    line-height: 30px;
+    color: #929396;
+    font-style: normal;
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/* 3. QUE HACEMOS --------------------------------------------------------*/
+
+.item {
+    margin-bottom: 23px;
+}
+
+article.item:last-child h5.h5{
+	padding: 12px 0;
+}
+
+.item_introtext{
+	text-align: justify;
+	color: #5a5a57;
+    font-size: 16px;
+    font-weight: 300;
+    font-weight: bold;
+    line-height: 20px
+}
+
+.quehacemos-info i.fas {
+    color: #ef9d00;
+    font-size: 34px;
+    line-height: 50px;
+    min-width: 37px;
+}
+
+.quehacemos-info i.fas.float-left {
+    margin-right: 10px;
+}
+
+/* 4. CONTADOR -----------------------------------------------------------*/
+
+#contador [class*="col"]{
+	-webkit-box-shadow: inset 48px 0px 50px -24px rgba(0,0,0,0.62);
+	-moz-box-shadow: inset 48px 0px 50px -24px rgba(0,0,0,0.62);
+	box-shadow: inset 48px 0px 50px -24px rgba(0,0,0,0.62);
+}
+
+section#contador #first{
+	background: #716f6e
+}
+
+section#contador #rest{
+	background: #555
+}
+
+section#contador #seguimos{
+	position: absolute;
+	right: 30px;
+	top: 50%;
+	background: none !important;
+	margin-top: -50px;
+	padding: 0;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: inset none;
+	box-shadow: inset none;
+}
+
+section#contador #seguimos .numscroller{
+	font-size: 35px;
+	font-weight: bold;
+	font-style: oblique;
+}
+
+.desc{
+	font-size: 19px;
+	font-weight: bold;
+	color: #fff;
+    max-width: 170px;
+	margin: 36px auto 0;
+}
+
+.desc:before{
+	content: '';
+    display: table;
+    width: 100%;
+    max-width: 28px;
+    margin: 0 auto 24px;
+    border-bottom: 1px solid #fff;
+}
+
+/* 5. EMPRESA ------------------------------------------------------------*/
+
+/* 6. PROYECTOS ----------------------------------------------------------*/
+
+.mg-bt-30{
+	margin-bottom: 30px;
+}
+
+section#proyectos{
+	background: #efefef;
+	padding-bottom: 0;
+}
+
+section#proyectos  .mg-bt-30 img:hover{
+	opacity: .7;
+	cursor: pointer;
+}
+
+/* 7. FOUNDERS -----------------------------------------------------------*/
+
+section#founders{
+	background: #f3b631;
+}
+
+section#founders h1.nombres{
+	margin: 20px 0;
+	font: 900 25px "MetaPro";
+}
+
+section#founders h2.cargo{
+	font-size: 20px;
+}
+
+section#founders h1{
+	margin: 20px 0;
+	font: 900 50px "MetaPro";
+}
+
+section#founders h1, section#founders h2{
+	color: #fff;
+}
+
+section#founders h1.titulos:after{
+    border-color: #fff;
+}
+
+section#founders p{
+	color: #fff;
+	margin-bottom: 100px;
+}
+
+section#founders p.nombres{
+	margin-bottom: 0;
+	margin-top: 40px;
+}
+
+section#proyectos button, section#founders button{
+	padding: 10px 15px;
+	text-transform: uppercase;
+	background: #333;
+	border: none;
+	font-family: 'MetaPro';
+	margin: 100px 0 0;
+	color: #fff;
+	font-weight: bold;
+}
+
+section#internas button.btn{
+	padding: 0;
+}
+
+section#proyectos button{
+	background: #f3b631;
+	margin: 30px 0 60px; 
+}
+
+section#founders button:hover, section#proyectos button:hover{
+	background: #d0a444;
+	cursor: pointer
+}
+
+/* 8. CONTACTO -----------------------------------------------------------*/
+
+section#contacto{
+	border-top: 10px solid #585854;
+	padding: 0;
+}
+
+section#contacto a{
+	color: #fff;
+}
+
+section#contacto map{
+	position: relative
+}
+
+section#contacto .blend-map{
+	-webkit-box-shadow: inset -48px 0px 50px -24px rgba(0,0,0,0.62);
+	-moz-box-shadow: inset -48px 0px 50px -24px rgba(0,0,0,0.62);
+	box-shadow: inset -48px 0px 50px -24px rgba(0,0,0,0.62);
+	position: absolute;
+	z-index: 1;
+	height: 977px;
+	width: 150px;
+	right: 0;
+}
+
+section#contacto iframe{
+	width: 100%;
+	height: 961px;
+	border: none;
+}
+
+section#contacto input{
+	padding: 32px 20px;
+	font-size: 25px;
+}
+
+section#contacto .form-group{
+	margin: 2rem 0 0;
+}
+
+/* 9. FOOTER -------------------------------------------------------------*/
+
+footer{
+	position: relative;
+	background: #5d5d5d;
+	padding:0;
+}
+
+footer .sticky{
+	background: transparent;
+	padding: 16px 0;
+}
+
+footer .logo-footer{
+	padding: 15px 30px;
+	background: #4b4b4b;
+}
+
+footer .copyright{
+	padding-top: 10px;
+	padding-bottom: 10px;
+	background: #4c4c4c;
+	color: #fff;
+	font-family: 'MetaPro-Norm';
+	font-weight: normal;
+}
+
+footer .copyright a{
+	color: #fff;
+}
+
+footer .copyright a:hover{
+	color: #fff;
+}
+
+/* 10. INTERNAS ----------------------------------------------------------*/
+
+section#internas{
+	padding: 60px 0 0;
+	background: #eee
+}
+
+section#internas h1.titulos:after{
+	margin: 23px auto 0;
+}
+
+.on{
+	padding-top: 50px;
+	margin-top: -150px;
+	background: rgba(255,255,255,1);
+	background: -moz-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -webkit-gradient(left top, left bottom, color-stop(0%, rgba(255,255,255,1)), color-stop(100%, rgba(238,238,238,1)));
+	background: -webkit-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -o-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -ms-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: linear-gradient(to bottom, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#eeeeee', GradientType=0 );
+	box-shadow: 1px -20px 20px 0px #0000002b
+}
+
+.marcas [class*="col"]{
+	margin-bottom: 30px;	
+}
+
+.legends-internas{
+	color: #fff;
+	padding: 130px 0px 45px
+}
+
+.legends-internas h1{
+	line-height: 35px;
+	font-family: 'MetaPro';
+	font-size: 45px;
+	font-weight: 900
+}
+
+.legends-internas h1 span{
+	font-weight: normal;
+	font-size: 25px;
+}
+
+section#internas .circles{
+	margin-bottom: 20px;
+}
+
+.grupo button.modal-grupo{
+	background: none;
+}
+
+.grupo button.modal-grupo:hover{
+	cursor: pointer
+}
+
+.btn.focus, .btn:focus{
+	box-shadow: none !important;
+}
+
+.grupo [class*="col"]{
+	margin-bottom: 20px;
+}
+
+.grupo [class*="col"]:last-child{
+	margin-bottom: 0;
+}
+
+.list-group{
+	padding-left: 15px !important; 
+}
+
+.list-group-item.active{
+	color: #fff;
+	background: #444 !important;
+    border: none !important;
+}
+
+a.list-group-item:hover{
+	background: #f3f3f3;
+}
+
+.obras{
+	padding-bottom: 50px;
+}
+
+.media{
+	margin-bottom: 20px;
+}
+
+.media:last-child{
+	margin: 0;
+}
+
+.nav-pills a.nav-link{
+	color: #444 !important
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+	color: #fff !important; 
+	background: #f3b631 !important
+}
+
+.nav-pills a.nav-link:hover{
+	background: #f3f3f3;
+	padding-left: 25px;
+}
+
+.nav-pills .nav-item a.nav-link:hover{
+	padding-left: 1rem;
+	background: #f3f3f3;
+}
+
+h5.modal-title{
+	font: bold 25px "MetaPro";
+	color: #f3b631;
+	margin: 0 !important
+}
+
+.modal-body img{
+	margin-bottom: 20px;
+}
+
+/**********************************
+ * grilla-galerias
+ **********************************/
+
+

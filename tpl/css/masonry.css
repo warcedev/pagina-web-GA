@@ -1,0 +1,2062 @@
+.grid { max-width: 1200px; }
+
+/* clearfix */
+.grid:after {
+    content: '';
+    display: block;
+    clear: both;
+}
+
+.grid-item {
+    vertical-align: top;
+    display: inline-block;
+    background: white;
+    padding: 1em;
+    margin: 0 0 1.5em;
+    -webkit-transition:1s ease all;
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    box-shadow: 2px 2px 4px 0 #ccc;
+}
+
+.grid-item img{ width: 100%; }
+.grid-item a{text-decoration: none; }
+.grid-item span{ display: block; padding-top: 5px; text-transform: uppercase; color: #333333; }
+.grid-item .descripcion p{
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    hyphens: auto;
+    margin-bottom: 0px;
+}
+.grid-item:hover{ background: #FFAF10; }
+.grid-item:hover span{ color: white; }
+.grid-item:hover a{ text-decoration: none; }
+.grid-sizer, .grid-item { width: 24%; }
+
+
+#boxes {
+    /*margin: 30px auto 139px auto;*/
+    margin: 30px auto auto auto;
+    font-family: 'PT Sans';
+    font-size: 14px;
+    line-height: 1.5;
+    word-wrap: break-word
+}
+
+#boxes .box {
+    float: left;
+    margin: 0 30px 30px 0
+}
+
+#boxes .box.small {
+    width: 255px
+}
+
+#boxes .box.medium {
+    width: 540px
+}
+
+#boxes .box.large {
+    width: 825px
+}
+
+#boxes .rte ul, #boxes .rte ol {
+    padding-left: 18px
+}
+
+#boxes .rte blockquote {
+    margin: 1em 0 1em 0;
+    padding-left: 10px;
+    border-left: 2px solid rgba(0, 0, 0, 0.1)
+}
+
+#boxes .rte img {
+    max-width: 100%;
+    height: auto
+}
+
+#boxes .box.medium#search-title {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    padding: 0 20px;
+    background-color: #fff;
+    width: 500px;
+    display: none
+}
+
+@media only screen and (min-device-width: 768px) and (max-device-width: 1024px) {
+    #boxes .box.medium#search-title {
+        width: 215px
+    }
+}
+
+#boxes .box.medium#search-title .search_query:before, #boxes .box.medium#search-title .tag:before {
+    content: '\2018'
+}
+
+#boxes .box.medium#search-title .search_query:after, #boxes .box.medium#search-title .tag:after {
+    content: '\2019'
+}
+
+#boxes #footer-wrap {
+    position: absolute;
+    text-align: center;
+    bottom: -79px;
+    left: 50%
+}
+
+#boxes #moar-posts, #boxes #pagination {
+    position: relative;
+    text-align: center;
+    left: -50%;
+    line-height: 48px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px
+}
+
+#boxes #pagination a, #boxes #pagination div {
+    padding: 0 20px
+}
+
+#boxes #pagination a:last-child, #boxes #pagination div:last-child {
+    -webkit-border-radius: 0 6px 6px 0;
+    -moz-border-radius: 0 6px 6px 0;
+    -ms-border-radius: 0 6px 6px 0;
+    -o-border-radius: 0 6px 6px 0;
+    border-radius: 0 6px 6px 0
+}
+
+#boxes #pagination a:first-child, #boxes #pagination div:first-child {
+    -webkit-border-radius: 6px 0 0 6px;
+    -moz-border-radius: 6px 0 0 6px;
+    -ms-border-radius: 6px 0 0 6px;
+    -o-border-radius: 6px 0 0 6px;
+    border-radius: 6px 0 0 6px
+}
+
+#boxes #pagination a {
+    position: relative;
+    display: inline-block;
+    margin-left: 1px;
+    margin-right: 1px
+}
+
+#boxes #pagination a .bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    z-index: -1
+}
+
+#boxes #pagination div {
+    position: relative;
+    display: inline-block
+}
+
+#boxes #pagination div .bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    z-index: -1
+}
+
+#boxes #moar-posts {
+    display: none;
+    padding: 0 20px;
+    cursor: pointer
+}
+
+#boxes #moar-posts .bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    z-index: -1
+}
+
+#boxes #moar-posts .load {
+    opacity: 1
+}
+
+#boxes #moar-posts .animation {
+    font-size: 32px;
+    line-height: 33px;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+    display: block;
+    opacity: 0
+}
+
+#back-to-top {
+    z-index: 10;
+    position: fixed;
+    right: 20px;
+    bottom: -100px;
+    width: 48px;
+    height: 48px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px
+}
+
+#back-to-top .bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    z-index: -1
+}
+
+#back-to-top .icon {
+    position: absolute;
+    top: 15px;
+    left: 16px;
+    text-indent: -8px;
+    text-align: center;
+    width: 15px;
+    line-height: 5px;
+    border-top-width: 2px;
+    border-top-style: solid;
+    cursor: pointer
+}
+
+.infinite-scroll #boxes #pagination {
+    display: none
+}
+
+.infinite-scroll #boxes #moar-posts {
+    display: block
+}
+
+#infscr-loading {
+    display: none !important
+}
+
+.ie-bg {
+    display: none
+}
+
+.arrow {
+    background-color: #FF00FF;
+    bottom: -13px;
+    content: "";
+    height: 29px;
+    left: 45px;
+    position: absolute;
+    -webkit-transform: rotate(-92deg) skew(30deg, 20deg);
+    -moz-transform: rotate(-92deg) skew(30deg, 20deg);
+    -ms-transform: rotate(-92deg) skew(30deg, 20deg);
+    -o-transform: rotate(-92deg) skew(30deg, 20deg);
+    transform: rotate(-92deg) skew(30deg, 20deg);
+    width: 20px;
+    z-index: -1
+}
+
+#ask_form, #submit_form {
+    max-width: 100%
+}
+
+#sidebar {
+    visibility: hidden;
+    opacity: 0
+}
+
+#sidebar .sidebar-block {
+    margin-top: 30px;
+    position: relative
+}
+
+#sidebar .sidebar-block:first-child {
+    margin-top: 0
+}
+
+#sidebar .sidebar-block h1 {
+    margin-top: 25px;
+    font-size: 16px
+}
+
+#sidebar #profile .avatar {
+    display: block;
+    width: 100%;
+    border-radius: 6px 6px 0 0
+}
+
+#sidebar #profile a.portrait {
+    border-radius: 6px 6px 0 0;
+    padding: 53px 63px 30px;
+    display: block
+}
+
+#sidebar #profile a.portrait .portrait {
+    display: block
+}
+
+#sidebar #profile #blog-description {
+    position: relative;
+    padding: 0 20px
+}
+
+#sidebar #profile #blog-description h1 {
+    font-size: 18px
+}
+
+#sidebar #profile #blog-description .description {
+    margin: 1em 0;
+    margin-bottom: 1.5em
+}
+
+#sidebar #profile #navigation {
+    list-style-type: none;
+    padding: 0;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0
+}
+
+#sidebar #profile #navigation > li {
+    position: relative;
+    margin-top: 1px
+}
+
+#sidebar #profile #navigation > li .icon {
+    top: -3px
+}
+
+#sidebar #profile #navigation > li:last-child {
+    border-radius: 0 0 6px 6px
+}
+
+#sidebar #profile #navigation > li .ask-label, #sidebar #profile #navigation > li .submit-label {
+    overflow: hidden;
+    white-space: nowrap;
+    display: inline-block;
+    width: 180px;
+    height: 29px;
+    margin-left: 2px
+}
+
+#sidebar #profile #navigation > li > a, #sidebar #profile #navigation > li #pages, #sidebar #profile #navigation > li #search {
+    display: block;
+    padding: 0 20px;
+    height: 48px;
+    line-height: 48px
+}
+
+#sidebar #profile #navigation > li #pages {
+    position: relative;
+    cursor: pointer
+}
+
+#sidebar #profile #navigation > li #pages #page-list {
+    position: absolute;
+    display: none;
+    opacity: 0;
+    z-index: 1999;
+    width: 200px;
+    top: 19px;
+    left: 195px;
+    font-size: 14px;
+    text-transform: none;
+    font-weight: 400;
+    cursor: auto
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul {
+    list-style-type: none;
+    padding: 15px 0 15px 19px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    width: 200px;
+    white-space: nowrap;
+    line-height: 35px
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul#shown {
+    position: absolute;
+    top: -50%;
+    background-color: #fff;
+    -webkit-box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4);
+    -moz-box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4)
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul#shown:after {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    display: block;
+    position: absolute;
+    top: 49%;
+    left: -5px;
+    z-index: -1;
+    -webkit-transform: rotate(45deg);
+    -moz-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    -o-transform: rotate(45deg);
+    transform: rotate(45deg);
+    -webkit-box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4);
+    -moz-box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4);
+    box-shadow: 0 0 4px 0 rgba(0, 0, 0, 0.4)
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul#shown:before {
+    content: '';
+    width: 10px;
+    height: 10px;
+    background-color: #fff;
+    display: block;
+    position: absolute;
+    top: 49%;
+    left: -5px;
+    -webkit-transform: rotate(45deg);
+    -moz-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    -o-transform: rotate(45deg);
+    transform: rotate(45deg)
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul#hidden {
+    filter: progid:DXImageTransform.Microsoft.Alpha(Opacity=0);
+    opacity: 0;
+    visibility: hidden
+}
+
+#sidebar #profile #navigation > li #pages #page-list ul li a {
+    width: 180px;
+    display: block;
+    overflow: hidden
+}
+
+#sidebar #profile #navigation > li #search #search-form {
+    display: inline-block
+}
+
+#sidebar #profile #navigation > li #search #search-form input {
+    background: 0;
+    border: 0;
+    font-size: 12px;
+    font-weight: 700;
+    font-family: 'PT Sans';
+    text-transform: uppercase;
+    letter-spacing: 1px
+}
+
+#sidebar #profile #navigation > li #search #search-form input:focus {
+    outline: none
+}
+
+#sidebar #social-links, #sidebar #twitter, #sidebar #likes, #sidebar #flickr, #sidebar #instagram, #sidebar #contributors, #sidebar #who-i-follow {
+    display: none;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px
+}
+
+#sidebar #contributors {
+    padding: 0 20px;
+    display: block
+}
+
+#sidebar #contributors ul {
+    padding: 0;
+    list-style-type: none;
+    position: relative;
+    left: 5px
+}
+
+#sidebar #contributors ul li {
+    display: inline-block;
+    margin-right: 13px;
+    margin-bottom: 7px
+}
+
+#sidebar #contributors ul li a {
+    display: inline-block
+}
+
+#sidebar #contributors ul li a img {
+    display: inline-block;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    border-radius: 3px
+}
+
+#sidebar #social-links {
+    padding: 0 0 20px 20px
+}
+
+#sidebar #social-links h1 {
+    margin-bottom: 3px
+}
+
+#sidebar #social-links a {
+    line-height: 28px;
+    letter-spacing: 6px
+}
+
+#sidebar #social-links a .icon {
+    font-size: 51px
+}
+
+#sidebar #social-links .youtube.icon, #sidebar #social-links .google-plus.icon, #sidebar #social-links .facebook.icon {
+    position: relative;
+    top: -1px
+}
+
+#sidebar #twitter {
+    padding: 0 20px 20px 20px
+}
+
+#sidebar #twitter h1 {
+    margin-bottom: -4px
+}
+
+#sidebar #twitter .tweet {
+    padding-bottom: 10px
+}
+
+#sidebar #twitter .tweet a {
+    font-weight: 400
+}
+
+#sidebar #twitter .tweet .tweet-content {
+    position: relative;
+    margin-bottom: 23px;
+    border-radius: 6px;
+    padding: 10px 8px
+}
+
+#sidebar #twitter .tweet .tweet-content:after {
+    bottom: -10px;
+    content: "";
+    height: 24px;
+    left: 50px;
+    position: absolute;
+    -webkit-transform: rotate(-82deg) skew(30deg, 20deg);
+    -moz-transform: rotate(-82deg) skew(30deg, 20deg);
+    -ms-transform: rotate(-82deg) skew(30deg, 20deg);
+    -o-transform: rotate(-82deg) skew(30deg, 20deg);
+    transform: rotate(-82deg) skew(30deg, 20deg);
+    width: 14px;
+    z-index: 0
+}
+
+#sidebar #twitter .tweet .meta {
+    position: relative;
+    height: 30px;
+    font-size: 12px
+}
+
+#sidebar #twitter .tweet .meta .avatar {
+    display: block;
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 0;
+    left: 0
+}
+
+#sidebar #twitter .tweet .meta .avatar img {
+    display: block;
+    width: 30px;
+    height: 30px
+}
+
+#sidebar #twitter .tweet .meta .user, #sidebar #twitter .tweet .meta .date {
+    position: absolute;
+    left: 30px;
+    padding-left: 8px
+}
+
+#sidebar #twitter .tweet .meta .user {
+    top: -3px
+}
+
+#sidebar #twitter .tweet .meta .date {
+    bottom: -3px
+}
+
+#sidebar #likes h1 {
+    margin-left: 20px;
+    margin-right: 20px
+}
+
+#sidebar #likes ul#likes {
+    display: block;
+    list-style-type: none;
+    padding: 0;
+    font-size: 12px;
+    margin-top: -10px
+}
+
+#sidebar #likes ul#likes li.like_post {
+    margin: 20px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    background-color: #fff;
+    position: relative
+}
+
+#sidebar #likes ul#likes li.like_post img {
+    display: block;
+    max-width: 100%
+}
+
+#sidebar #likes ul#likes li.like_post .like_caption {
+    padding: 0 12px 0 12px
+}
+
+#sidebar #likes ul#likes li.like_post .like_caption blockquote {
+    margin-right: 0
+}
+
+#sidebar #likes ul#likes li.like_post .like_title, #sidebar #likes ul#likes li.like_post .like_link {
+    font-weight: 700;
+    font-size: 16px;
+    margin: 12px
+}
+
+#sidebar #likes ul#likes li.like_post .post_info_bottom {
+    padding: 0 12px 15px 12px;
+    display: block !important;
+    margin-top: 1em
+}
+
+#sidebar #likes ul#likes li.like_post .post_info_bottom a:first-child {
+    display: none
+}
+
+#sidebar #likes ul#likes li.like_post.like_photo_post .like_photo {
+    display: block;
+    width: 100%;
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+    border-radius: 6px 6px 0 0
+}
+
+#sidebar #likes ul#likes li.like_post.like_chat_post .like_chat:nth-child(2) .like_line:first-child {
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+    border-radius: 6px 6px 0 0
+}
+
+#sidebar #likes ul#likes li.like_post.like_chat_post .like_chat .like_line {
+    padding: 5px 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .soundcloud_audio_player {
+    width: 215px
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .spotify_audio_player {
+    height: 80px
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .album_art {
+    border-radius: 6px 6px 0 0
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post blockquote {
+    margin: 1em 0 1em 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .placeholder {
+    height: auto
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .id3_tags {
+    list-style: none;
+    padding: 0 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .id3_tags li:before {
+    font-weight: 700
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .track_name:before {
+    content: 'Track:'
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .artist_name:before {
+    content: 'Artist:'
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .album_name:before {
+    content: 'Album:'
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .play_button {
+    display: none
+}
+
+#sidebar #likes ul#likes li.like_post.like_audio_post .like_post_body {
+    padding: 0 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_video_post .like_video img {
+    display: block;
+    width: 191px;
+    margin: 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_note_post .like_note {
+    margin: 12px
+}
+
+#sidebar #likes ul#likes li.like_post.like_note_post .like_note > blockquote {
+    margin: 1em 0
+}
+
+#sidebar #likes ul#likes li.like_post.like_note_post .like_note br:nth-child(2), #sidebar #likes ul#likes li.like_post.like_note_post .like_note br:nth-child(3) {
+    display: none
+}
+
+#sidebar #likes ul#likes li.like_post.like_note_post .like_note > strong:first-child {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    padding: 12px;
+    position: relative;
+    z-index: 1;
+    display: block;
+    margin-bottom: 24px
+}
+
+#sidebar #likes ul#likes li.like_post.like_quote_post .like_left_quote, #sidebar #likes ul#likes li.like_post.like_quote_post .like_right_quote {
+    display: none
+}
+
+#sidebar #likes ul#likes li.like_post.like_quote_post > .like_quote {
+    display: block;
+    margin: 12px;
+    font-size: 14px
+}
+
+#sidebar #likes ul#likes li.like_post.like_quote_post .like_source {
+    display: block;
+    margin: 12px;
+    text-align: right
+}
+
+#sidebar #likes ul#likes li.like_post.like_text_post p {
+    margin-left: 12px;
+    margin-right: 12px
+}
+
+#sidebar #likes a.moar-likes {
+    padding: 0 20px;
+    margin-bottom: 1.5em;
+    display: block;
+    font-weight: 700
+}
+
+#sidebar #likes a.moar-likes .icon {
+    margin-left: 4px;
+    font-weight: 400
+}
+
+#sidebar #instagram, #sidebar #flickr {
+    padding: 0 20px
+}
+
+#sidebar #instagram a, #sidebar #flickr a {
+    display: block;
+    margin-bottom: 20px
+}
+
+#sidebar #instagram a img, #sidebar #flickr a img {
+    display: block;
+    width: 100%;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px
+}
+
+#sidebar #who-i-follow {
+    padding: 0 20px;
+    display: block
+}
+
+#sidebar #who-i-follow ul {
+    padding: 0;
+    list-style-type: none;
+    position: relative;
+    left: 5px
+}
+
+#sidebar #who-i-follow ul li {
+    display: inline-block;
+    margin-right: 13px;
+    margin-bottom: 7px
+}
+
+#sidebar #who-i-follow ul li a {
+    display: inline-block
+}
+
+#sidebar #who-i-follow ul li a img {
+    display: inline-block;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    border-radius: 3px
+}
+
+.clearit:before, .clearit:after {
+    content: "";
+    display: table
+}
+
+.clearit:after {
+    clear: both
+}
+
+.clearit {
+    *zoom: 1
+}
+
+.photo-slideshow .row {
+    clear: both;
+    width: 100%
+}
+
+.photo-slideshow .pxu-photo {
+    display: block;
+    float: left;
+    margin-bottom: 0;
+    width: 100%;
+    overflow: hidden
+}
+
+.photo-slideshow .pxu-photo img {
+    width: 100%;
+    height: auto
+}
+
+.photo-slideshow .pxu-photo:first-child img {
+    margin-left: 0
+}
+
+.photo-slideshow .count-1 {
+    width: 100%
+}
+
+.photo-slideshow .count-2 {
+    width: 50%
+}
+
+.photo-slideshow .count-3 {
+    width: 33.3%
+}
+
+.photo-slideshow .count-3:first-child {
+    width: 33.4%
+}
+
+.photo-slideshow .count-4 {
+    width: 25%
+}
+
+.photo-slideshow .count-5 {
+    width: 20%
+}
+
+.photo-slideshow .info {
+    display: none
+}
+
+.photo-data {
+    position: relative;
+    float: left
+}
+
+.icons {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 20px;
+    height: 66px;
+    text-indent: -9999px;
+    z-index: 999;
+    visibility: hidden
+}
+
+.icons > span, .icons .tumblr-box span {
+    width: 20px;
+    height: 20px;
+    display: block;
+    margin-bottom: 2px;
+    cursor: pointer
+}
+
+.zoom {
+    background: url("http://static.tumblr.com/hugxd2w/kgem0so9j/zoom-icon.png")
+}
+
+.info {
+    background: url("http://static.tumblr.com/hugxd2w/ffwm0so9t/info-icon.png");
+    position: relative
+}
+
+.pxu-data {
+    position: absolute;
+    top: 30px;
+    left: -110px;
+    width: 240px;
+    background: #000;
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.4;
+    text-indent: 0;
+    padding: 20px;
+    display: none;
+    opacity: 0;
+    filter: alpha(opacity=0);
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+    box-shadow: 2px 2px 7px rgba(0, 0, 0, 0.55);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    border-radius: 5px;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box
+}
+
+.pxu-caption {
+    margin-top: 0;
+    word-wrap: break-word
+}
+
+.pxu-caption:before {
+    content: url("http://static.tumblr.com/hugxd2w/SSBm6wxmm/caption-icon.png");
+    opacity: .5;
+    filter: alpha(opacity=50);
+    -ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=50)";
+    float: left;
+    margin-right: 5px
+}
+
+.pxu-data.caption-only .pxu-caption {
+    margin-bottom: 0
+}
+
+.pxu-data table {
+    font-family: "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+    font-weight: 700;
+    width: 100%
+}
+
+.pxu-data table tr {
+    width: 100%
+}
+
+.pxu-data table tr td {
+    width: 50%;
+    font-weight: 700;
+    padding-bottom: 15px
+}
+
+.pxu-data table tr:last-child td {
+    padding-bottom: 0
+}
+
+.pxu-data .label {
+    color: #cccccc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 10px;
+    text-align: right;
+    padding-right: 12px;
+    font-weight: 400
+}
+
+.arrow-down {
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid rgba(0, 0, 0, 0.85);
+    position: absolute;
+    top: -10px;
+    left: 110px
+}
+
+.permalink-page #boxes article.post h1.title {
+    margin-top: 1.2em;
+    font-size: 21px
+}
+
+/*.post {
+	visibility: hidden;
+	opacity: 0
+}*/
+
+.post.small h1.title {
+    font-size: 16px;
+    margin-top: 22px !important
+}
+
+.post.small .caption {
+    font-size: 13px
+}
+
+.post.medium h1.title, .post.large h1.title {
+    font-size: 21px
+}
+
+.post.medium h1.title, .post.large h1.title {
+    font-size: 18px
+}
+
+.post.medium .caption, .post.large .caption {
+    font-size: 14px
+}
+
+.post .post-content {
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+    border-radius: 6px 6px 0 0;
+    padding-bottom: 7px;
+    background-color: #fff;
+    box-shadow: 2px 2px 4px 0 #ccc;
+}
+
+.post .post-content:last-child {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px
+}
+
+.post .post-content h1.title {
+    padding: 0 20px;
+    margin: 27px 0 2px 0
+}
+
+.post .post-content .caption {
+    padding: 0 20px
+}
+
+.post .post-content .caption h1, .post .post-content .caption h2, .post .post-content .caption h3, .post .post-content .caption h4, .post .post-content .caption h5, .post .post-content .caption h6 {
+    margin: 1em 0
+}
+
+.post .post-content .caption h3 {
+    font-size: 1.25em
+}
+
+.post .post-content .caption h4 {
+    font-size: 1.15em; font-weight: bold;
+}
+
+.post .post-content .caption h5 {
+    font-size: 1em
+}
+
+.post .post-content .caption h6 {
+    font-size: .85em;
+    text-transform: uppercase
+}
+
+.post .post-content .reblog-source {
+    font-size: 12px;
+    margin-bottom: 0;
+    text-indent: -7px
+}
+
+.post .post-content .reblog-source span {
+    margin-right: -4px
+}
+
+.post .post-content .tumblr-source {
+    margin-top: 0;
+    font-size: 12px
+}
+
+.post .post-content .tumblr-source:first-child {
+    margin-top: 10px
+}
+
+.post .post-content .tags {
+    font-size: 14px;
+    text-indent: -4px;
+    font-style: italic
+}
+
+.post .post-content .tags .icon {
+    margin-left: -2px;
+    font-style: normal
+}
+
+.post .post-type-icon-wrap {
+    height: 0;
+    float: right;
+    position: relative
+}
+
+.post .post-type-icon-wrap .border {
+    width: 40px;
+    height: 40px;
+    background-color: #000;
+    z-index: 1;
+    position: absolute;
+    top: -18px;
+    right: -20px;
+    -webkit-border-radius: 100px;
+    -moz-border-radius: 100px;
+    -ms-border-radius: 100px;
+    -o-border-radius: 100px;
+    border-radius: 100px
+}
+
+.post .post-type-icon-wrap a.post-type-icon {
+    display: block;
+    position: absolute;
+    width: 38px;
+    height: 38px;
+    top: 1px;
+    right: 1px;
+    border-radius: 100px;
+    border-width: 0;
+    border-style: solid;
+    line-height: 38px;
+    text-indent: 15px;
+    z-index: 1
+}
+
+.post .post-type-icon-wrap a.post-type-icon span {
+    position: relative;
+    left: -11px;
+    top: 0
+}
+
+.post .post-meta {
+    height: 48px;
+    overflow: hidden;
+    position: relative;
+    top: 1px;
+    height: 48px
+}
+
+.post .post-meta .spacer {
+    display: table-cell
+}
+
+.post .post-meta .spacer .spacer {
+    display: block;
+    width: 1px;
+    height: 1px
+}
+
+.post .post-meta .cell {
+    display: table-cell;
+    position: relative;
+    padding: 0 23px 0 11px;
+    min-width: 14px;
+    white-space: nowrap;
+    height: 48px;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 48px;
+    font-size: 11px;
+    font-weight: 700
+}
+
+.post .post-meta .cell > * {
+    position: relative;
+    top: 1px
+}
+
+.post .post-meta .cell .icon {
+    top: 0
+}
+
+.post .post-meta .cell .text, .post .post-meta .cell .comment-count {
+    position: relative
+}
+
+.post .post-meta .cell.notes .icon {
+    top: -1px
+}
+
+.post .post-meta .cell.pxu-share {
+    width: 100%;
+    right: 0;
+    padding-right: 0
+}
+
+.post .post-meta .cell.pxu-share > :last-child {
+    margin-right: -100px
+}
+
+.post .post-meta .cell.pxu-share .icon {
+    top: -1px
+}
+
+.post .post-meta .cell.pxu-share .share-button {
+    cursor: pointer
+}
+
+.post .post-meta .cell:first-child {
+    -webkit-border-radius: 0 0 0 6px;
+    -moz-border-radius: 0 0 0 6px;
+    -ms-border-radius: 0 0 0 6px;
+    -o-border-radius: 0 0 0 6px;
+    border-radius: 0 0 0 6px
+}
+
+.post .post-meta .cell.pxu-share {
+    -webkit-border-radius: 0 0 6px 0;
+    -moz-border-radius: 0 0 6px 0;
+    -ms-border-radius: 0 0 6px 0;
+    -o-border-radius: 0 0 6px 0;
+    border-radius: 0 0 6px 0
+}
+
+.post .post-meta .share-container {
+    display: none;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    right: 0;
+    left: 0;
+    line-height: 38px;
+    text-align: center;
+    color: #fff
+}
+
+.post .post-meta .share-container .share-cell {
+    display: table-cell;
+    position: relative
+}
+
+.post .post-meta .share-container .share-cell:last-child {
+    -webkit-border-radius: 0 0 6px 0;
+    -moz-border-radius: 0 0 6px 0;
+    -ms-border-radius: 0 0 6px 0;
+    -o-border-radius: 0 0 6px 0;
+    border-radius: 0 0 6px 0
+}
+
+.post .post-meta .share-container .share-cell.twitter, .post .post-meta .share-container .share-cell.facebook, .post .post-meta .share-container .share-cell.pinterest {
+    position: relative;
+    top: 0
+}
+
+.post .post-meta .share-container .share-cell.twitter, .post .post-meta .share-container .share-cell.twitter:link, .post .post-meta .share-container .share-cell.twitter:visited, .post .post-meta .share-container .share-cell.facebook, .post .post-meta .share-container .share-cell.facebook:link, .post .post-meta .share-container .share-cell.facebook:visited, .post .post-meta .share-container .share-cell.pinterest, .post .post-meta .share-container .share-cell.pinterest:link, .post .post-meta .share-container .share-cell.pinterest:visited {
+    color: #fff
+}
+
+.post .post-meta .share-container .share-cell.twitter {
+    line-height: 41px;
+    padding: 0 18px;
+    right: 2px
+}
+
+.post .post-meta .share-container .share-cell.facebook {
+    line-height: 41px;
+    padding: 0 19px;
+    right: 1px
+}
+
+.post .post-meta .share-container .share-cell.facebook:after {
+    content: '';
+    width: 27px;
+    height: 6px;
+    position: absolute;
+    bottom: 11px;
+    left: 28%;
+    background-color: rgba(255, 255, 255, 0.3)
+}
+
+.post .post-meta .share-container .share-cell.pinterest {
+    padding: 0 15px
+}
+
+.post .post-meta .share-container .close {
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    padding-left: 15px;
+    -webkit-border-radius: 0 0 0 6px;
+    -moz-border-radius: 0 0 0 6px;
+    -ms-border-radius: 0 0 0 6px;
+    -o-border-radius: 0 0 0 6px;
+    border-radius: 0 0 0 6px
+}
+
+.post .post-meta .share-container .close .icon {
+    top: -5px
+}
+
+.post .post-meta .share-container .short-link {
+    background-color: #fff;
+    color: #000;
+    position: relative;
+    right: 3px
+}
+
+.post .post-meta .share-container .short-link a, .post .post-meta .share-container .short-link a:link {
+    color: #999
+}
+
+.post .post-meta .share-container .short-link a:visited {
+    color: #999
+}
+
+.post .post-meta .share-container .short-link .big {
+    font-size: 11px;
+    padding: 0 18px;
+    position: relative;
+    white-space: nowrap;
+    margin-bottom: -20px
+}
+
+.post .post-meta .share-container .short-link .big .url {
+    font-size: 12px;
+    margin-left: 12px;
+    color: #999;
+    position: relative;
+    top: -4px;
+    border: none;
+    outline: none
+}
+
+.post .post-meta .share-container .short-link .big span, .post .post-meta .share-container .short-link .big a {
+    position: relative;
+    top: -4px
+}
+
+.post .post-meta .share-container .short-link .small {
+    display: none;
+    font-size: 41px
+}
+
+.post .post-meta .share-container .short-link .small a {
+    position: relative;
+    top: -1px
+}
+
+.post .post-meta .share-container .twitter {
+    background-color: #09aeec;
+    width: 71px
+}
+
+.post .post-meta .share-container .facebook {
+    background-color: #3b5c97;
+    width: 69px
+}
+
+.post .post-meta .share-container .pinterest {
+    background-color: #cb2027;
+    width: 59px;
+    font-size: 67px
+}
+
+.post .post-meta .share-container .pinterest.disabled {
+    background-color: #e8e8e8;
+    color: #aaa
+}
+
+.post .post-comments, .post .tumblr-notes {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff
+}
+
+.post .post-comments {
+    margin-bottom: 80px
+}
+
+.post .tumblr-notes {
+    padding-bottom: 0
+}
+
+.post .tumblr-notes h2 {
+    font-size: 18px;
+    margin-top: 4px
+}
+
+.post .tumblr-notes ol.notes {
+    list-style-type: none;
+    padding: 0;
+    font-size: 12px
+}
+
+.post .tumblr-notes ol.notes li {
+    margin: 0 -20px;
+    line-height: 36px;
+    padding: 0 20px
+}
+
+.post .tumblr-notes ol.notes li .avatar {
+    display: inline-block;
+    height: 16px;
+    width: 16px;
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    border-radius: 3px;
+    position: relative;
+    top: 4px;
+    margin-right: 8px
+}
+
+.post .tumblr-notes ol.notes li blockquote {
+    padding: 0 0 7px 44px;
+    margin: -3px 0 0 0
+}
+
+.post .tumblr-notes ol.notes li:last-child {
+    border-radius: 0 0 6px 6px
+}
+
+#boxes .small .post-meta .share-cell {
+    font-size: 41px;
+    line-height: 36px;
+    height: 32px
+}
+
+#boxes .small .post-meta .share-cell .big {
+    display: none !important
+}
+
+#boxes .small .post-meta .share-cell .small {
+    display: block !important
+}
+
+#boxes .small .post-meta .share-cell.short-link {
+    padding: 0 11px;
+    text-indent: -1px
+}
+
+#boxes .small .post-meta .share-cell.twitter {
+    padding: 0 12px
+}
+
+#boxes .small .post-meta .share-cell.facebook {
+    padding: 0 12px
+}
+
+#boxes .small .post-meta .share-cell.facebook:after {
+    bottom: 13px
+}
+
+#boxes .small .post-meta .share-cell.pinterest {
+    padding: 0 10px;
+    font-size: 53px
+}
+
+#boxes .small .post-meta .share-cell.facebook:after {
+    left: 22%
+}
+
+#boxes .small .post-meta .close .icon {
+    left: -4px
+}
+
+#boxes .small .post-meta .cell.comments .comment-count {
+    display: none
+}
+
+#boxes .small .post-meta .cell {
+    padding-right: 10px
+}
+
+#boxes .small .post-meta .cell .text {
+    display: none
+}
+
+#boxes .small .post-meta .cell.notes .text, #boxes .small .post-meta .cell .comment-count {
+    margin-right: 9px;
+    display: inline
+}
+
+.type-answer .question {
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+    border-radius: 6px;
+    margin: 24px 20px 0 20px;
+    padding: 14px;
+    position: relative;
+    z-index: 1
+}
+
+.type-answer div.asker {
+    margin: 16px 20px 22px 20px
+}
+
+.type-answer div.asker img.portrait {
+    -webkit-border-radius: 3px;
+    -moz-border-radius: 3px;
+    -ms-border-radius: 3px;
+    -o-border-radius: 3px;
+    border-radius: 3px;
+    width: 32px;
+    height: 32px;
+    position: relative;
+    top: 11px;
+    margin-right: 10px
+}
+
+.type-answer div.asker a {
+    margin-left: 0
+}
+
+.type-audio .post-content {
+    border-radius: 11px 11px 0 0
+}
+
+.type-audio .album-art-area {
+    position: relative;
+    background-color: #e8e9eb;
+    border-radius: 7px 7px 0 0
+}
+
+.type-audio .album-art-area .album-art {
+    display: block;
+    width: 100%;
+    border-radius: 6px 6px 0 0
+}
+
+.type-audio .album-art-area .overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    padding: 12px;
+    opacity: .5;
+    z-index: 1000;
+    display: none
+}
+
+.type-audio .album-art-area .overlay .download {
+    position: absolute;
+    top: 0;
+    right: 2px
+}
+
+.type-audio .album-art-area .overlay .download a {
+    display: block
+}
+
+.type-audio .album-art-area .placeholder {
+    display: none;
+    position: relative
+}
+
+.type-audio .album-art-area .placeholder .vinyl {
+    -webkit-border-radius: 1000px;
+    -moz-border-radius: 1000px;
+    -ms-border-radius: 1000px;
+    -o-border-radius: 1000px;
+    border-radius: 1000px;
+    position: absolute
+}
+
+.type-audio .album-art-area .placeholder .vinyl .matrix {
+    background-color: #000;
+    background-color: rgba(0, 0, 0, 0.2);
+    -webkit-border-radius: 1000px;
+    -moz-border-radius: 1000px;
+    -ms-border-radius: 1000px;
+    -o-border-radius: 1000px;
+    border-radius: 1000px;
+    position: absolute
+}
+
+.type-audio .album-art-area .standard-player-wrap {
+    display: none;
+    position: absolute;
+    top: 50%;
+    left: 50%
+}
+
+.type-audio .album-art-area .standard-player-wrap .standard-player {
+    position: absolute;
+    top: -33px;
+    left: -22px;
+    width: 46px;
+    height: 46px;
+    -webkit-border-radius: 45px;
+    -moz-border-radius: 45px;
+    -ms-border-radius: 45px;
+    -o-border-radius: 45px;
+    border-radius: 45px;
+    background-color: #fff
+}
+
+.type-audio .album-art-area .standard-player-wrap .standard-player span {
+    overflow: hidden;
+    position: absolute;
+    top: 10px;
+    left: 9px;
+    width: 27px;
+    height: 26px
+}
+
+.type-audio .album-art-area .custom-player-wrap {
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden
+}
+
+.type-audio .album-art-area .custom-player-wrap .button-wrap {
+    position: absolute;
+    top: 50%;
+    left: 50%
+}
+
+.type-audio .album-art-area .custom-player-wrap .button-wrap .button {
+    width: 100px;
+    height: 100px;
+    -webkit-border-radius: 50px;
+    -moz-border-radius: 50px;
+    -ms-border-radius: 50px;
+    -o-border-radius: 50px;
+    border-radius: 50px;
+    position: absolute;
+    top: -65px;
+    left: -50px;
+    cursor: pointer
+}
+
+.type-audio .album-art-area .custom-player-wrap .button-wrap .button:after {
+    content: " ";
+    top: 68px;
+    left: 43px;
+    height: 0;
+    width: 0;
+    position: absolute;
+    border: solid transparent;
+    position: absolute;
+    border-left-color: white;
+    border-width: 11px;
+    border-left-width: 19px;
+    margin-top: -30px
+}
+
+.type-audio .album-art-area .custom-player-wrap .button-wrap .button.playing:after {
+    border: 0;
+    width: 6px;
+    height: 20px;
+    top: 69px;
+    left: 40px;
+    border-right: solid 7px white;
+    border-left: solid 7px white
+}
+
+.type-audio .album-art-area .custom-player-wrap .bar {
+    position: absolute;
+    height: 30px;
+    right: 0;
+    bottom: -30px;
+    left: 0;
+    background: rgba(0, 0, 0, 0.4)
+}
+
+.type-audio .album-art-area .custom-player-wrap .bar .buffered {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 0
+}
+
+.type-audio .album-art-area .custom-player-wrap .bar .progress {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 0
+}
+
+.type-audio .song-meta {
+    margin-top: 22px;
+    padding: 0 20px;
+    font-size: 16px;
+    font-weight: 700
+}
+
+.type-audio .song-meta .album {
+    font-size: 14px;
+    font-weight: 400
+}
+
+.type-audio .song-meta .album .album {
+    font-weight: 700
+}
+
+.type-audio .song-meta .plays {
+    font-weight: 400;
+    font-size: 12px;
+    margin-top: 7px
+}
+
+.type-audio .post-content > iframe {
+    width: 100% !important;
+    margin-bottom: -13px
+}
+
+.type-audio .post-content > iframe.small {
+    height: 80px !important
+}
+
+.type-audio .post-content > iframe.medium {
+    height: 620px !important
+}
+
+.type-audio .caption {
+    min-height: 12px
+}
+
+.type-audio iframe.spotify_audio_player {
+    background-color: #000;
+    margin-bottom: 4px
+}
+
+#boxes .type-audio .button {
+    width: 46px;
+    height: 46px;
+    top: -33px;
+    left: -22px
+}
+
+#boxes .type-audio .button:after {
+    top: 46px;
+    left: 19px;
+    border-width: 7px;
+    border-left-width: 12px
+}
+
+#boxes .type-audio .button.playing:after {
+    width: 4px;
+    height: 13px;
+    border-width: 4px;
+    top: 47px;
+    left: 17px
+}
+
+#boxes .type-audio .bar {
+    height: 20px
+}
+
+.small .placeholder {
+    height: 245px
+}
+
+.small .placeholder .vinyl {
+    width: 175px;
+    height: 175px;
+    top: 26px;
+    left: 38px
+}
+
+.small .placeholder .vinyl .matrix {
+    width: 64px;
+    height: 64px;
+    top: 55px;
+    left: 58px
+}
+
+.medium .placeholder {
+    height: 540px
+}
+
+.medium .placeholder .vinyl {
+    width: 430px;
+    height: 430px;
+    top: 39px;
+    left: 55px
+}
+
+.medium .placeholder .vinyl .matrix {
+    width: 140px;
+    height: 140px;
+    top: 146px;
+    left: 145px
+}
+
+.type-chat.medium, .type-chat.large {
+    font-size: 16px
+}
+
+.type-chat .post-content {
+    padding-bottom: 0
+}
+
+.type-chat .post-content h1.title {
+    margin-bottom: 22px
+}
+
+.type-chat .post-content ul.chat {
+    list-style-type: none;
+    padding: 0;
+    margin: 0
+}
+
+.type-chat .post-content ul.chat li {
+    padding: 10px 20px
+}
+
+.type-chat .post-content ul.chat li .label {
+    font-weight: 700;
+    margin-right: 10px
+}
+
+.type-chat .post-content ul.chat:first-child li:first-child {
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+    border-radius: 6px 6px 0 0
+}
+
+.type-chat .post-content .tumblr-source {
+    padding: 0 20px;
+    margin-top: 11px
+}
+
+.type-chat .post-content .tags {
+    padding: 0 20px
+}
+
+.type-link .caption {
+    min-height: 9px
+}
+
+.type-photo .post-content {
+    -webkit-border-radius: 12px 12px 0 0;
+    -moz-border-radius: 12px 12px 0 0;
+    -ms-border-radius: 12px 12px 0 0;
+    -o-border-radius: 12px 12px 0 0;
+    border-radius: 12px 12px 0 0
+}
+
+.type-photo img.photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 5px;
+    -webkit-border-radius: 6px 6px 0 0;
+    -moz-border-radius: 6px 6px 0 0;
+    -ms-border-radius: 6px 6px 0 0;
+    -o-border-radius: 6px 6px 0 0;
+    border-radius: 6px 6px 0 0
+}
+
+.type-photo .photo-wrap {
+    position: relative
+}
+
+.type-photoset .photo-slideshow {
+    margin: 20px 20px 0 20px
+}
+
+.type-photoset .caption {
+    min-height: 5px
+}
+
+.type-quote .quote {
+    font-size: 16px;
+    padding: 20px 20px 0 20px
+}
+
+.type-quote .source {
+    padding: 2px 20px 0 20px;
+    font-size: 14px;
+    text-align: right;
+    display: none
+}
+
+.type-quote .source span.source-text {
+    font-weight: 700
+}
+
+.type-quote .caption {
+    margin-top: 1em;
+    margin-bottom: .75em;
+    font-size: 14px
+}
+
+.type-quote .tags-source {
+    padding: 0 20px
+}
+
+.type-text .post-content > .caption:first-child {
+    margin-top: 9px
+}
+
+.type-text .post-content .caption {
+    min-height: 11px
+}
+
+.type-video .video-player-wrap {
+    margin: 20px 20px 0 20px
+}
+
+.type-video .video-player-wrap iframe {
+    display: block
+}
+
+.type-video .caption {
+    min-height: 13px
+}
+
+.type-video .video-player-wrap a, .type-video .video-player-wrap a img {
+    width: 100% !important;
+    height: auto !important
+}
+
+.lt-ie9 .vinyl {
+    display: none !important
+}
+
+.lt-ie9 .post-meta .cell {
+    padding-right: 16px !important
+}
+
+.lt-ie9 .post-meta .comment-count {
+    top: 0 !important
+}
+
+.lt-ie9 .post-meta .share-container .share-cell {
+    padding-bottom: 15px
+}
+
+.lt-ie9 .post-meta .share-container .share-cell.close {
+    padding-bottom: 12px
+}
+
+.lt-ie9 #sidebar #pages #page-list ul:before, .lt-ie9 #sidebar #pages #page-list ul:after {
+    display: none !important
+}
+
+.lt-ie9 .question .arrow {
+    display: none !important
+}
+
+.lt-ie9 #sidebar #likes .arrow {
+    display: none !important
+}
+
+.lt-ie9 #sidebar #twitter .tweet .tweet-content:after {
+    display: none !important
+}
+
+.lt-ie9 #moar-posts .animation {
+    display: none !important
+}
+
+.lt-ie9 .ie-bg {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1
+}
+
+.lt-ie9 .small .exif .value {
+    height: 25px
+}
+
+.lt-ie10 .small .post-meta .share-container .share-cell {
+    padding-bottom: 12px
+}
+
+.lt-ie10 .small .post-meta .share-container .short-link .small a {
+    top: -4px
+}
+
+.lt-ie10 .post-type-icon .icon {
+    top: -2px !important
+}
+
+.lt-ie10 .facebook:after {
+    bottom: 10px !important
+}
+
+.clearfix:before, .clearfix:after {
+    content: " ";
+    display: table
+}
+
+.clearfix:after {
+    clear: both
+}

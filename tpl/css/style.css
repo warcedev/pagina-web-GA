@@ -1,0 +1,1140 @@
+/*--------------------------------------------------------------------------
+TEMPLATE GOMEZ ABENTE by DOSS Estudio
+www.gomezabente.com.py
+Diseño: Diego Rodriguez
+Desarrollo: Kanvas Lab;
+----------------------------------------------------------------------------
+
+==========================================
+
+1. GLOBALES ------------------------------------
+	2. TOP -------------------------------------
+	3. MENU ------------------------------------
+	4. LEYENDAS HOME ---------------------------
+	5. MAPS ------------------------------------
+	6. CONTENEDOR RESTO INFO -------------------
+		1. SECCIONES ---------------------------
+		2. TITULOS -----------------------------
+		3. QUE HACEMOS -------------------------
+		4. CONTADOR ----------------------------
+		5. EMPRESA -----------------------------
+		6. PROYECTOS ---------------------------
+		7. FOUNDERS ----------------------------
+		8. CONTACTO ----------------------------
+		9. FOOTER ------------------------------ 
+		10. INTERNAS ---------------------------
+		11.	HELPERS ----------------------------
+
+==========================================
+
+1. GLOBALES --------------------------------------------------------------*/
+
+@import url("../fonts/fonts.css");
+
+body{
+	font-family: 'MetaPro-Norm', serif !important;
+	background: #fff;
+	overflow-x: hidden;
+}
+
+.h-30{ height: 30% !important; }
+.h-40{ height: 40% !important; }
+.h-45{ height: 45% !important; }
+.h-50{ height: 50% !important; }
+.h-55{ height: 55% !important; }
+.h-60{ height: 60% !important; }
+.h-70{ height: 70% !important; }
+
+a, a:hover, button, button:hover, :hover, img{
+	transition-duration: .3s;
+}
+
+h5, .h5 {
+    font-size: 18px;
+    line-height: 30px;
+    font-family: montserrat,sans-serif;
+    font-weight: 700;
+    color: #20202c;
+    font-style: normal;
+    margin-bottom: 20px !important;
+}
+
+.pd-100{
+	padding-top: 60px;
+}
+
+/* 2. TOP ----------------------------------------------------------------*/
+.flex-direction-nav a{
+	height: 60px !important;
+}
+.no-gutters{
+	margin-left: 0;
+	margin-right: 0;
+}
+
+#home{
+	height: 685px;
+	position: fixed;
+	top: 0;
+	z-index: -1;
+	/*background: url('../img/retpo.jpg') no-repeat center top;*/
+	background-size: cover;
+}
+
+#clientes{
+	height: 400px;
+	background: url('../img/clientes.jpg') no-repeat center top;
+	background-size: cover;
+}
+
+a.logo{
+	position: absolute;
+	top: 0;
+	z-index: 1;
+	background: #3b3b39;
+	padding: 30px 20px;
+}
+
+.top-bar-adress{
+	background: #000;
+	color: #fff;
+}
+
+/* 3. MENU ---------------------------------------------------------------*/
+
+.navbar{
+	font-family: 'MetaPro';
+	font-weight: normal;
+	font-size: 20px;
+	text-transform: uppercase;
+}
+
+.navbar-light .navbar-toggler-icon{
+	margin: 10px 0 0;
+	background-image: none !important;
+}
+
+.navbar-light .navbar-toggler {
+    color: #fff !important;
+    border-color: #fff !important;
+}
+
+.navbar-light .navbar-nav .nav-item:first-child{
+	padding-left: 0;
+}
+
+.navbar-light .navbar-nav .nav-item:last-child{
+	padding-right: 0;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #fff !important;
+    padding: 8px;
+}
+
+/* 4. LEYENDAS HOME ------------------------------------------------------*/
+
+.legends{
+	font-family: "MetaPro";
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	color: #fff;
+}
+
+.span-position{
+	margin-top: -30px
+}
+
+.legends h1{
+	font-weight: 900;
+	font-size: 120px;
+}
+
+.legends h2{
+	font-weight: 900;
+	font-size: 40px;
+}
+
+.legends h1 span.ch, .legends h2 span.ch {
+	font-weight: 900;
+	font-size: 60px;
+}
+
+.legends h1 span,.legends h2 span{
+	font-weight: normal;
+	font-size: 25px;
+}
+
+/* 5. MAPS ---------------------------------------------------------------*/
+
+.maps{
+	max-width: 200px;
+	top: 430px !important;
+	left: 50px !important;
+}
+
+.fixed-bottom button{
+	opacity: 1;
+	transition: opacity 1s ease-out;
+}
+.fixed-bottom button.hide{
+	opacity: 0;
+}
+
+.hide{
+	opacity: 0;
+}
+.d-none{
+	display: none;
+}
+
+.maps button{
+	background: none;
+	border: none;
+}
+
+.maps button:hover{
+	cursor: pointer;
+}
+
+.maps button:focus, .maps button:active{
+	border: none;
+}
+
+/* 6. CONTENEDOR RESTO INFO ----------------------------------------------*/
+
+.resto{
+	position: absolute;
+    z-index: 2;
+    /*margin: 651px 0 0;*/
+	margin: 0;
+}
+	
+/* 1. SECCIONES ----------------------------------------------------------*/
+
+/* 2. TITULOS ------------------------------------------------------------*/
+
+section{
+	background: #fff;
+	padding: 60px;
+}
+
+section h1.titulos{
+	color: #20202c;
+    font: 900 2.5rem "MetaPro";
+	letter-spacing: 0;
+    margin-bottom: 20px;
+	line-height: 1;
+}
+
+section h1.titulos:after{
+	content: '';
+    display: block;
+    width: 100%;
+    max-width: 70px;
+    margin: 23px 0;
+    border-bottom: 3px solid #dfa423;
+}
+
+section h2.subtitle{
+	font-size: 16px;
+    line-height: 30px;
+    color: #929396;
+    font-weight: bold;
+    margin-bottom: 5px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+/* 3. QUE HACEMOS --------------------------------------------------------*/
+
+.item {
+    margin-bottom: 10px;
+}
+
+article.item:last-child h5.h5{
+	padding: 12px 0;
+}
+
+.item_introtext{
+	text-align: left;
+	color: #5a5a57;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px
+}
+.item_introtext p{
+	text-align: left;
+	line-height: 18px;
+	letter-spacing: 0;
+	font-size: 14px;
+}
+
+.quehacemos-info i.fas {
+    color: #ef9d00;
+    font-size: 34px;
+    line-height: 50px;
+    min-width: 37px;
+}
+
+.quehacemos-info i.fas.float-left {
+    margin-right: 10px;
+}
+
+.quehacemos-info .item_content .h5{
+	letter-spacing: 0;
+	font-weight: bold;
+	font-size: 1.5rem;
+	font-family: 'MetaPro';
+}
+
+.inner-container{
+	width: 70%;
+	margin:auto;
+}
+
+/* 4. CONTADOR -----------------------------------------------------------*/
+
+#contador [class*="col"]{
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.62);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.62);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.62);
+}
+
+#contador [class*="clmn"]{
+	float:left;
+	width: 16.666666666666667%;
+	min-height: 270px;
+	padding: 60px 30px;
+}
+
+#contador .contenedor:first-child{ box-shadow: none;}
+#contador .contenedor .clmn:first-child{ width: 10.666666666666667%; }
+#contador .contenedor .clmn:last-child{ width: 22.666666666666667%; }
+
+.animated-numbers .contenedor{
+	float: left;
+	width: 100%;
+}
+.animated-numbers .item{
+	margin: 0;
+}
+
+.animated-numbers .item:first-child{
+	background: #a7a7a5;
+	box-shadow: none !important;
+}
+.animated-numbers .item:nth-child(2){
+	background: #5d5b59;
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.32);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.32);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.32);
+}
+.animated-numbers .item:nth-child(3){
+	background: #51514e;
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.22);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.22);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.22);
+}
+.animated-numbers .item:nth-child(4){
+	background: #464644;
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.18);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.18);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.18);
+}
+.animated-numbers .item:nth-child(5){
+	background: #333432;
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.12);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.12);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.12);
+}
+.animated-numbers .item:nth-child(6){
+	background: #212221;
+	-webkit-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.1);
+	-moz-box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.1);
+	box-shadow: inset 48px 0 50px -24px rgba(0,0,0,0.1);
+}
+
+
+section#contador #seguimos{
+	background: #212221 url('../img/blend-2.png') repeat-y left;
+	position: relative;
+}
+
+section#contador #seguimos .numscroller{
+	font-size: 2rem;
+	font-weight: bold;
+	font-style: oblique;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%,-50%);
+	width: 60%;
+	text-align: left;
+}
+
+.desc{
+	font-family: "MetaPro";
+	font-size: 21px;
+	font-weight: bold;
+	color: #fff;
+    max-width: 110px;
+	line-height: 1.2;
+	margin: 1.3rem auto 0;
+}
+
+.desc:before{
+	content: '';
+    display: table;
+    width: 100%;
+    max-width: 28px;
+    margin: 0 auto 16px;
+    border-bottom: 1px solid #fff;
+}
+
+/* 5. EMPRESA ------------------------------------------------------------*/
+
+/* 6. PROYECTOS ----------------------------------------------------------*/
+
+.mg-bt-30{
+	margin-bottom: 30px;
+}
+
+section#proyectos{
+	background: #efefef;
+	padding-bottom: 0;
+}
+
+section#proyectos  .mg-bt-30 img:hover{
+	opacity: .7;
+	cursor: pointer;
+}
+
+/* 7. FOUNDERS -----------------------------------------------------------*/
+
+section#founders{
+	background: #f3b631;
+}
+
+section#founders h1.nombres{
+	margin: 20px 0 0 0;
+	font: normal 16px "MetaPro";
+	letter-spacing: 0.05rem;
+}
+
+section#founders h2.cargo{
+	font: normal 16px "MetaPro";
+	letter-spacing: 0.05rem;
+	text-transform: uppercase;
+}
+
+section#founders h1{
+	margin: 10px 0;
+	font: 900 2.4rem "MetaPro";
+	line-height: 1;
+	/*text-transform: uppercase;*/
+}
+
+section#founders h1, section#founders h2{
+	color: #fff;
+}
+
+section#founders h1.titulos:after{
+    border-color: #fff;
+}
+
+section#founders p{
+	color: #fff;
+	margin-top: 30px;
+	margin-bottom: 50px;
+	font: bold 1.05rem "MetaPro";
+}
+
+section#founders p.nombres{
+	margin-bottom: 0;
+	margin-top: 40px;
+}
+
+section#proyectos button, section#founders button{
+	padding: 10px 15px;
+	text-transform: uppercase;
+	background: #333;
+	border: none;
+	font-family: 'MetaPro', serif;
+	margin: 40px 0 0;
+	color: #fff;
+	font-weight: bold;
+}
+
+section#internas button.btn{
+	padding: 0;
+}
+
+section#proyectos button{
+	background: #f3b631;
+	margin: 30px 0 60px; 
+}
+
+section#founders button:hover, section#proyectos button:hover{
+	background: #d0a444;
+	cursor: pointer
+}
+
+/* 8. CONTACTO -----------------------------------------------------------*/
+
+section#contacto{
+	border-top: 10px solid #585854;
+	padding: 0;
+	background-size: cover;
+	background: white url("../img/bg-contacto.jpg") no-repeat right center;
+}
+
+section#contacto a{
+	color: #fff;
+}
+
+section#contacto map{
+	position: relative
+}
+
+section#contacto .blend-map{
+	-webkit-box-shadow: inset -48px 0 50px -24px rgba(0,0,0,0.62);
+	-moz-box-shadow: inset -48px 0 50px -24px rgba(0,0,0,0.62);
+	box-shadow: inset -48px 0 50px -24px rgba(0,0,0,0.62);
+	position: absolute;
+	z-index: 1;
+	height: 730px;
+	width: 150px;
+	right: 0;
+}
+
+section#contacto iframe{
+	width: 100%;
+	height: 724px;
+	border: none;
+}
+
+section#contacto input{
+	padding: 32px 20px;
+	font-size: 18px;
+	font-weight: bold;
+	color:#999;
+}
+
+section#contacto .form-group{
+	margin: 1.5rem 0 0 0;
+}
+
+/* 9. FOOTER -------------------------------------------------------------*/
+
+footer{
+	position: relative;
+	background: #5d5d5d;
+	padding:0;
+	z-index: 1032 !important;
+}
+
+footer .sticky{
+	background: transparent;
+	padding: 16px 0;
+}
+
+footer .logo-footer{
+	padding: 15px 30px;
+	background: #4b4b4b;
+}
+
+footer .copyright{
+	padding-top: 10px;
+	padding-bottom: 10px;
+	background: #3b3b39;
+	color: #fff;
+	font-family: 'MetaPro-Norm', serif;
+	font-weight: normal;
+}
+
+footer .copyright a{
+	color: #fff;
+}
+
+footer .copyright a:hover{
+	color: #fff;
+}
+
+/* 10. INTERNAS ----------------------------------------------------------*/
+
+section#internas{
+	padding: 10rem 0 0;
+	background: #eee
+}
+
+section#internas h1.titulos:after{
+	margin: 23px auto 0;
+}
+
+.on{
+	padding-top: 50px;
+	margin-top: -150px;
+	background: rgba(255,255,255,1);
+	background: -moz-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -webkit-gradient(left top, left bottom, color-stop(0%, rgba(255,255,255,1)), color-stop(100%, rgba(238,238,238,1)));
+	background: -webkit-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -o-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: -ms-linear-gradient(top, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	background: linear-gradient(to bottom, rgba(255,255,255,1) 0%, rgba(238,238,238,1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffffff', endColorstr='#eeeeee', GradientType=0 );
+	box-shadow: 1px -20px 20px 0px #0000002b
+}
+
+.marcas [class*="col"]{
+	margin-bottom: 30px;	
+}
+
+.legends-internas{
+	color: #fff;
+	padding: 180px 0 45px
+}
+
+.legends-internas h1{
+	line-height: 35px;
+	font-family: 'MetaPro';
+	font-size: 45px;
+	font-weight: 900
+}
+
+.legends-internas h1 span{
+	font-weight: normal;
+	font-size: 25px;
+}
+
+section#internas .circles{
+	margin-bottom: 20px;
+}
+
+.grupo button.modal-grupo{
+	background: none;
+}
+
+.grupo button.modal-grupo:hover{
+	cursor: pointer
+}
+
+.btn.focus, .btn:focus{
+	box-shadow: none !important;
+}
+
+.grupo [class*="col"]{
+	margin-bottom: 20px;
+}
+
+.grupo [class*="col"]:last-child{
+	margin-bottom: 0;
+}
+
+.list-group{
+	padding-left: 15px !important; 
+}
+
+.list-group-item.active{
+	color: #fff;
+	background: #444 !important;
+    border: none !important;
+}
+
+a.list-group-item:hover{
+	background: #f3f3f3;
+}
+
+.obras{
+	padding-bottom: 50px;
+}
+
+.media{
+	margin-bottom: 20px;
+}
+
+.media:last-child{
+	margin: 0;
+}
+
+.nav-pills a.nav-link{
+	color: #444 !important
+}
+
+.nav-pills .nav-link.active, .nav-pills .show>.nav-link{
+	color: #fff !important; 
+	background: #f3b631 !important
+}
+
+.nav-pills a.nav-link:hover{
+	background: #f3f3f3;
+	padding-left: 25px;
+}
+
+.nav-pills .nav-item a.nav-link:hover{
+	padding-left: 1rem;
+	background: #f3f3f3;
+}
+
+h5.modal-title{
+	font: bold 25px "MetaPro";
+	color: #f3b631;
+	margin: 0 !important
+}
+
+.modal-body img{
+	margin-bottom: 20px;
+}
+
+div#quehacemos{
+	background: #fff url('../img/quehacemos.jpg') no-repeat right center;
+	background-size: cover;
+	/*background-position-y: 50px !important;*/
+}
+
+/* 11. HELPERS -------------------------------------------------------------- */
+.p-t-20{ padding-top: 20px !important; }
+.p-t-50{ padding-top: 50px !important; }
+.p-b-20{ padding-bottom: 20px !important; }
+.p-r-20{ padding-right: 20px !important; }
+.p-l-70{ padding-left: 70px !important; }
+.p-l-50{ padding-left: 50px !important; }
+.p-50{ padding: 50px !important; }
+.p-20{ padding: 20px !important; }
+.p-b-0{ padding-bottom: 0 !important; }
+.p-t-0{ padding-top: 0 !important; }
+.p-l-0{ padding-left: 0 !important; }
+.m-b-0{ margin-bottom: 0 !important; }
+
+.show{ display: block !important; }
+#mainNav.goTop{ margin-top: 0 !important; padding-top: 0; padding-bottom: 0; background-color: #4b4a48; }
+
+.fixed-top .navbar-brand{
+	padding: 10px 20px 20px 20px;
+	background-color: #3b3b39;
+	-webkit-box-shadow: 10px 0 10px 0 rgba(22,22,22,0.62);
+	-moz-box-shadow: 10px 0 10px 0 rgba(22,22,22,0.62);
+	box-shadow: 10px 0 10px 0 rgba(22,22,22,0.62);
+}
+
+.navbar-expand-lg>.container, .navbar-expand-lg>.container-fluid{  }
+
+
+/*==============================================
+ Portfolio
+ ===============================================*/
+.portfolio {
+	margin: 40px 0 70px 0 !important;
+	z-index: 1031;
+}
+
+.portfolio .portfolio-item {
+	float: left;
+}
+
+.portfolio .portfolio-item .thumb {
+	position: relative;
+}
+
+.portfolio .slides {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.portfolio .portfolio-item .thumb img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.portfolio-meta li{ margin:10px 0 0 0 !important;}
+
+.portfolio-hover {
+	position: absolute;
+	top:0;
+	left:0;
+	right: 0;
+	bottom: 0;
+	margin: 0;
+	-webkit-transition: all .3s;
+	transition: all .3s;
+	opacity: 0;
+	border: 20px solid rgba(0, 0, 0, .1);
+	background-color: rgba(255, 255, 255, .9);
+}
+
+.portfolio-item:hover .portfolio-hover,
+.portfolio-item:hover .portfolio-hover .portfolio-description,
+.portfolio-item:hover .portfolio-hover .action-btn {
+	opacity: 1;
+}
+
+.portfolio-item:hover .portfolio-hover .action-btn {
+	top: 40%;
+	margin-top: -55px;
+}
+
+.portfolio-hover .portfolio-description {
+	position: absolute;
+	top: 50% !important;
+	bottom: initial !important;
+	width: 100%;
+	-webkit-transition: all .3s;
+	transition: all .3s;
+	-webkit-transform: translateY(-50%);
+	-ms-transform: translateY(-50%);
+	transform: translateY(-50%);
+	opacity: 0;
+}
+
+.portfolio-hover .action-btn {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	-webkit-transition: all .3s;
+	transition: all .3s;
+	-webkit-transform: translateY(45%);
+	-ms-transform: translateY(45%);
+	transform: translateY(45%);
+	text-align: center;
+	opacity: 0;
+	font-size: 35px;
+}
+
+.portfolio-description,
+.portfolio-description h4 a,
+.portfolio-hover .action-btn a {
+	text-align: center;
+	color: #222;
+}
+
+.portfolio-description h4 {
+	margin-bottom: 5px;
+	letter-spacing: 4px;
+	text-transform: uppercase;
+	font-size: 14px;
+}
+
+.portfolio-description p {
+	margin-bottom: 0;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	color: #757575;
+	font-size: 12px;
+	/*font-family: 'Abel', sans-serif;*/
+	font-weight: normal;
+}
+
+.portfolio-description a,
+.portfolio-title a {
+	color: #757575;
+}
+
+/*gutter*/
+.portfolio.gutter .portfolio-item {
+	padding: 10px;
+}
+
+/*portfolio 2 grid*/
+.portfolio.col-2 .portfolio-item {
+	width: 49.99%;
+}
+
+/*portfolio 3 grid*/
+.portfolio.col-3 .portfolio-item {
+	width: 33.3333333%;
+}
+
+/*portfolio 4 grid*/
+.portfolio.c-4 .portfolio-item {
+	width: 24.98%;
+}
+
+/*portfolio 5 grid*/
+.portfolio.col-5 .portfolio-item {
+	width: 19.99%;
+}
+
+/*portfolio 6 grid*/
+.portfolio.col-6 .portfolio-item {
+	width: 16.666666667%;
+}
+
+.portfolio-filter {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.portfolio-filter li {
+	display: inline-block;
+}
+
+.portfolio-filter li a {
+	margin: 0 15px;
+	/*font-family: 'Abel', sans-serif;*/
+	letter-spacing: 3px;
+	text-transform: uppercase;
+	color: #a9a8a8;
+	font-size: 14px;
+}
+
+.portfolio-filter li a:hover,
+.portfolio-filter li.active a {
+	color: #222;
+}
+
+/* ----------------------------------------------------------------
+	portfolio with title
+-----------------------------------------------------------------*/
+.portfolio-with-title .portfolio-item:hover .portfolio-hover .action-btn {
+	top: 50%;
+	margin-top: -45px;
+}
+
+.portfolio-with-title .portfolio-title {
+	padding: 15px 0;
+}
+
+.portfolio-with-title .portfolio-title h4,
+.portfolio-with-title .portfolio-title h4 a {
+	margin: 0;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #222;
+	font-size: 14px;
+}
+
+.portfolio-with-title .portfolio-title h3,
+.portfolio-with-title .portfolio-title h3 a {
+	margin: 0 0 10px 0;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #222;
+	font-size: 18px;
+}
+
+.portfolio-with-title .portfolio-title p {
+	margin: 0;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #7e7e7e;
+	font-size: 12px;
+	/*font-family: 'Abel', sans-serif;*/
+	font-weight: normal;
+}
+
+.portfolio-with-title.portfolio-masonry .portfolio-title {
+	padding: 15px;
+}
+
+.portfolio-with-title.portfolio-masonry.gutter .portfolio-title {
+	padding: 15px 0;
+}
+
+/* ----------------------------------------------------------------
+	portfolio masonry
+-----------------------------------------------------------------*/
+/* clear fix */
+.portfolio-masonry:after {
+	display: block;
+	clear: both;
+	content: "";
+}
+
+/* ---- .grid-item ---- */
+.portfolio-masonry .portfolio-item {
+	float: left;
+}
+
+.portfolio-masonry .portfolio-item-width2 {
+	width: 200px;
+}
+
+.portfolio-masonry .portfolio-item-height2 {
+	height: 200px;
+}
+
+.portfolio-nav-row {
+	position: relative;
+	padding: 40px 0;
+}
+
+.portfolio-nav {
+	position: absolute;
+	top: 50%;
+	right: 10px;
+	left: auto;
+	max-width: 300px;
+	margin-top: -12px;
+}
+
+.portfolio-nav.left {
+	position: absolute;
+	top: 50%;
+	right: auto;
+	left: 0;
+	max-width: 300px;
+	margin-top: -12px;
+}
+
+.portfolio-nav a {
+	display: block;
+	float: left;
+	margin-left: 20px;
+	text-align: center;
+	color: #aeaeae;
+}
+
+.portfolio-nav.left a {
+	margin-right: 20px;
+	margin-left: 0;
+}
+
+.portfolio-nav a:hover,
+.portfolio-nav a:hover span {
+	-webkit-transition: all .3s;
+	transition: all .3s;
+	color: #323232;
+}
+
+.portfolio-nav a span,
+.portfolio-nav a span i {
+	display: inline-block;
+	margin-top: 0;
+	-webkit-transition: all .3s;
+	transition: all .3s;
+}
+
+.portfolio-gap-less .portfolio {
+	margin: 0;
+}
+
+#mainNav .show .dropdown .dropdown-menu { display: block;}
+.lift-off{ display: none; }
+
+.mb-fix{ margin-bottom: 85px; }
+
+.desc-section{
+	margin-bottom: 40px;
+	font-weight: bold;
+	font-size: 1.4rem;
+}
+
+.box-obras-recientes{
+	height: 400px;
+	min-height: 400px;
+}
+.box-obras-recientes.h-auto{
+	height: auto !important;
+}
+.link-box-obras-recientes{
+	display: block;
+	height: 100%;
+	background-size: cover; background-position: center center;
+	/*background-color: #00CC00;*/
+}
+.p-30{ padding:15px; }
+.box-obras-recientes .corner-t-r{
+	position: absolute;
+	top:0;
+	right:0;
+	width: 24px;
+	height: 24px;
+	border-right:1px solid #333333;
+	border-top:1px solid #333333;
+}
+.box-obras-recientes .corner-t-l{
+	position: absolute;
+	top:0;
+	left:0;
+	width: 24px;
+	height: 24px;
+	border-left:1px solid #333333;
+	border-top:1px solid #333333;
+}
+.box-obras-recientes .corner-b-r{
+	position: absolute;
+	bottom:0;
+	right:0;
+	width: 24px;
+	height: 24px;
+	border-right:1px solid #333333;
+	border-bottom:1px solid #333333;
+}
+.box-obras-recientes .corner-b-l{
+	position: absolute;
+	bottom:0;
+	left:0;
+	width: 24px;
+	height: 24px;
+	border-left:1px solid #333333;
+	border-bottom:1px solid #333333;
+}
+.box-obras-recientes .corner-circle{
+	border-radius: 15px;
+	position: absolute;
+	z-index: 4;
+	top:0; left:0;
+	height: 16px;
+	width: 16px;
+	margin-top:-8px; margin-left:-8px;
+	background-color: #efefef;
+}
+.box-obras-recientes .corner-circle-r{
+	border-radius: 15px;
+	position: absolute;
+	z-index: 4;
+	top:0; right:0;
+	height: 16px;
+	width: 16px;
+	margin-top:-8px; margin-left:-8px;
+	background-color: #efefef;
+}
+
+.box-obras-recientes .corner-circle .circle-orange,
+.box-obras-recientes .corner-circle-r .circle-orange{
+	border:2px solid #f3b631;
+	border-radius: 15px;
+	height: 12px;
+	width: 12px;
+	display: block;
+	margin:2px 0 0 2px;
+}
+
+#internas span.nombres{
+	color: #f3b631;
+	margin: 10px 0 0 0;
+	display: block;
+	font: 900 19px "MetaPro";
+}
+#internas span.cargo{
+	display: block;
+	color: #f3b631;
+	margin: 0 0 5px 0;
+	font: bold 16px 'MetaPro';
+}
+#internas .grupo .circles .btn{
+	margin:auto 10px !important;
+}
+.maps-footer button, .maps-footer button:active, .maps-footer button:focus{
+	background: transparent;
+	border:none;
+	opacity:1 !important;
+	margin-right:20px;
+	outline:none;
+}
+
+.btn-social{
+	width: 24px;
+	height: 24px;
+	display: inline-block;
+	margin-right: 5px;
+	position: relative;
+	top:50%;
+	transform: translateY(-50%);
+}
+.btn-social img{ width: 100%; height: 100%; }

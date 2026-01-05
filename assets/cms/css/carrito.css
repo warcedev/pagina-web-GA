@@ -1,0 +1,99 @@
+/* - - - - - - - - - - - - - - - - - - - - - - - - - - - - 
+Titulo		: GOTZE
+URL 		: www.gotze.com.py
+Autor		: Kanvas
+URL Autor   : www.kanvaslab.com
+Creado 		: Noviembre 24 Año 2013 
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - */
+/* --- CUSTOM PURE --- */
+
+.pure-button-success,  .pure-button-error,  .pure-button-warning,  .pure-button-secondary {
+	color: white;
+	border-radius: 4px;
+	text-shadow: 0 1px 1px rgba(0, 0, 0, 0.2);
+}
+.pure-button-success {
+	background: rgb(28, 184, 65); /* this is a green */
+}
+.pure-button-error {
+	background: rgb(202, 60, 60); /* this is a maroon */
+}
+.pure-button-warning {
+	background: rgb(223, 117, 20); /* this is an orange */
+}
+.pure-button-secondary {
+	background: rgb(66, 184, 221); /* this is a light blue */
+}
+/* --- CARRITO --- */
+#frmCarrito #observacion{
+	width:100%;
+	height:100px;
+}
+#frmCarrito input.cantidad {
+	border: 1px solid #e1e1e1;
+	padding: 5px;
+	width: 55px;
+	text-align: center;
+}
+.tblDetalleCarrito tr td img {
+	border: 1px solid #ddd;
+}
+.tblDetalleCarrito tr td a {
+	text-decoration: underline;
+	color: #06C;
+}
+.tblDetalleCarrito tr td a:hover {
+	color: #F60;
+}
+.tblDetalleCarrito tr td a.eliminarItem {
+	width: auto;
+	display: inline-block;
+	padding: 5px;
+	background-color: #d9d9d9;
+	color: #333;
+	font-size: 11px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-khtml-border-radius: 3px;
+	border-radius: 3px;
+}
+.tblDetalleCarrito tr td a.eliminarItem:hover {
+	background-color: #900;
+	color: #FFF;
+}
+.tblDetalleCarrito tr td a.actualizarItem {
+	width: auto;
+	display: inline-block;
+	padding: 5px;
+	background-color: #d9d9d9;
+	color: #333;
+	font-size: 11px;
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-khtml-border-radius: 3px;
+	border-radius: 3px;
+}
+.tblDetalleCarrito tr td a.actualizarItem:hover {
+	background-color: #9C0;
+	color: #FFF;
+}
+.tblDetalleCarrito tr td span.total {
+	-moz-border-radius: 3px;
+	-webkit-border-radius: 3px;
+	-khtml-border-radius: 3px;
+	border-radius: 3px;
+	padding: 6px;
+	width: auto;
+	background-color: #FF9;
+	border: 1px solid #FC0;
+	margin: 0px 10px;
+}
+.tblDetalleCarrito tr td p {
+	font-size: 12px;
+	color: #666;
+	margin: 10px 0px 5px 0px;
+}
+.tblDetalleCarrito tr td span.precio {
+	color: #900;
+	font-size: 14px;
+}

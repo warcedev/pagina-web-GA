@@ -1,0 +1,195 @@
+.burger{
+  margin: -15px 0;
+  padding: 0;
+  width: 25px;
+  height: 50px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  box-shadow: none;
+  border-radius: none;
+  border: none;
+  cursor: pointer;
+  -webkit-transition: background .3s;
+  transition: background .3s;
+  z-index: 1000;
+  position: relative;
+  background: none;
+  transition: all 0.4s ease;
+}
+
+.affix .burger{
+  transition: all 0.4s ease;
+}
+
+
+.burger:focus {
+  outline: 0
+}
+
+.burger span {
+  display: block;
+  position: absolute;
+  width: 25px;
+  height: 4px;
+  background: #fff;
+  webkit-transition: 0.15s ease-in-out;
+    transition: 0.15s ease-in-out;
+}
+
+.burger span::after,.burger span::before{
+  position: absolute;
+  display: block;
+  left: 0;
+  width: 25px;
+  height: 4px;
+  background-color: #fff;
+  content: ""
+}
+
+.burger span::before {
+  top: 9px
+}
+
+.burger span::after {
+  bottom: -18px
+}
+
+.c-hamburger--htx span::before {
+  -webkit-transition-property: top, -webkit-transform;
+  transition-property: top, transform;
+  webkit-transition: 0.15s ease-in-out;
+    transition: 0.15s ease-in-out;
+}
+
+.c-hamburger--htx span::after {
+  -webkit-transition-property: bottom, -webkit-transform;
+  transition-property: bottom, transform;
+  webkit-transition: 0.15s ease-in-out;
+    transition: 0.15s ease-in-out;
+}
+
+.c-hamburger--htx.is-active span {
+  background: 0 0
+}
+
+.c-hamburger--htx.is-active span::before {
+  top: 9px;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg)
+  webkit-transition: 0.15s ease-in-out;
+    transition: 0.15s ease-in-out;
+}
+
+.c-hamburger--htx.is-active span::after {
+  bottom: -9px;
+  -webkit-transform: rotate(-45deg);
+  -ms-transform: rotate(-45deg);
+  transform: rotate(-45deg);
+  webkit-transition: 0.15s ease-in-out;
+    transition: 0.15s ease-in-out;
+}
+
+.menu-header {
+    position: relative;
+    margin-top: 50px;
+}
+
+.menu-header ul{
+  padding:0 20px;
+}
+
+.menu-header li {
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    margin: 0 auto;
+    line-height: 40px;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    transition: all 0.3s ease-out;
+}
+
+
+.menu-header li:first-child{
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 50px;
+}
+.menu-header li:hover {
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    transition: all 0.3s ease-out;
+}
+
+.menu-header li a{
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    position: relative;
+    z-index: 10000;
+}
+
+.menu-header li a:hover{
+  opacity: 10;
+  color: #fff;
+  text-decoration: none;
+}
+
+.expand {
+    width: 200px !important;
+}
+
+.responsive-menu {
+    background: #1f6c43;
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    color: #fff;
+    z-index: 10;
+    right: 0;
+    -webkit-transition: all 0.3s ease-out;
+    -moz-transition: all 0.3s ease-out;
+    transition: all 0.3s ease-out;
+    display: block;
+    box-sizing: border-box;
+    line-height: 1;
+    font-size: 16px;
+    font-weight: 300
+}
+
+.responsive-menu-wrapper {
+    width: 200px;
+    position: absolute;
+}
+
+.responsive-menu .social {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.responsive-menu a {
+    color: #fff;
+}
+
+.responsive-menu .social li {
+    display: inline-block;
+}
+
+.social svg {
+    width: 25px;
+    height: 25px;
+    color: #fff;
+}
+
+.social path {
+    fill: #fff;
+}
+
+.menu-header p{
+  margin: 30px 0;
+  font-size: 14px;
+  line-height: 30px;
+}

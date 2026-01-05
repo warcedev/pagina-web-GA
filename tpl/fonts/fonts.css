@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'MetaPro-Norm';
+    src: url('MetaPro-Norm.woff2') format('woff2'),
+        url('MetaPro-Norm.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MetaPro';
+    src: url('MetaPro-Bold.woff2') format('woff2'),
+        url('MetaPro-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'MetaPro';
+    src: url('MetaPro-Black.woff2') format('woff2'),
+        url('MetaPro-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+}
+

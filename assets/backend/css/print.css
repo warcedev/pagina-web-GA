@@ -1,0 +1,300 @@
+
+body .container{ padding:0px 50px !important; max-width: 800px; }
+
+body.big .container{ padding:0px 50px !important; max-width: 1024px; }
+
+.marg { /*margin: 4px 15px;*/ margin: 4px 0px; }
+.mf { margin: 0px -5px !important; }
+.table > tbody > tr > td {
+    padding: 3px 7px 3px 7px !important;
+    border: 1px solid #FF7B6E !important;
+    -webkit-print-color-adjust: exact !important;
+    font-size: 0.78em;
+}
+
+.table > thead > tr > th {
+    border: 1px solid #FF7B6E !important;
+    background-color:#FF7B6E !important;
+    color: white !important;
+    -webkit-print-color-adjust: exact !important;
+    padding:5px 10px !important;
+}
+
+.panel-heading { margin: -1px -1px -25px -1px !important; }
+
+.list-group-item { padding: 3px 7px 3px 7px !important; }
+
+address { margin-bottom: 0px;}
+
+.img-responsive { max-width: 54% !important; }
+
+.mlr-0 { margin-left: 0px !important; margin-right: 0px !important; }
+.no-float { float: none; }
+.p-0{ padding:0px !important; }
+
+.address { margin-top:20px; padding:0px 15px !important; }
+.address .img-responsive{ max-width:90% !important; margin-left:10px; }
+.address-g .img-responsive{ max-width:54% !important; margin-left:10px; }
+.address .col-left{ padding-right:5px !important;}
+.address .col-right{ padding-left:5px !important;}
+.big .address { margin-top:20px; padding:0px 15px !important; }
+
+/****************
+ ROTULO
+*****************/
+
+.rotulo-header .titulo{
+    text-align: center;
+    text-transform: uppercase;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 9pt !important;
+    padding:3px 3px;
+    color: white !important;
+    background-color: rgb(255, 123, 110) !important;
+    -webkit-print-color-adjust: exact;
+}
+
+.rotulo-header{
+    border:1px solid #FF7B6E;
+    margin:8px 0px !important;
+}
+
+.rotulo-header p b{ margin-right:5px; }
+
+.rotulo-header p{
+    font-size: 7pt !important;
+    margin:0px 5px !important;
+    padding:3px 0px;
+    line-height: 1.3em;
+    border-bottom:1px solid #aaaaaa;
+}
+
+.rotulo-header p span.left{
+    width: 40%;
+    float:left;
+}
+.rotulo-header p span.right{
+    width: 60%;
+    float:left;
+}
+.rotulo-header p.contenedor:after{
+    content: '';
+    display: block;
+    clear: both;
+}
+.rotulo-header p:last-child{
+    margin-bottom:10px;
+    border-bottom: none;
+}
+
+.rotulo-block{
+    border:1px solid #FF7B6E;
+    margin:5px 0px;
+}
+.rotulo-block p{
+    padding:1px 5px;
+    margin:0px;
+    border-bottom:1px solid #ccc;
+}
+.rotulo-block p:last-child{ border:none; }
+.rotulo-block .img-responsive{ max-width:33% !important; margin:5px auto; }
+.grande .img-responsive{ max-width:30% !important; margin:5px auto; }
+.rotulo-condicion p{ font-size:9pt !important; color:#FF7B6E !important; -webkit-print-color-adjust: exact; }
+.grande p{ font-size:9pt !important; color:#FF7B6E !important; -webkit-print-color-adjust: exact; margin-bottom: 5px; }
+
+.rotulo-footer{ margin: 0px 0px 10px 0px !important;background-color:#FF7B6E; color: white; }
+.rotulo-footer p{ padding: 5px;margin: 0px; color:white; font-size: 0.85em; }
+
+@media screen and (orientation: landscape) {
+    body.big .container { max-width: 80%; width: 80%; }
+}
+
+@media print {
+
+    /* insert your style declarations here */
+    body { -webkit-print-color-adjust: exact; }
+    body .container{ padding:0px 20px !important; }
+    body.big .container{ padding:0px 10px !important; }
+
+    .list-group-item { padding: 3px 7px 3px 7px !important; }
+
+    .nutrilab-color {
+        color: white !important;
+        background-color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact;
+    }
+
+    address { margin-bottom: 0px;}
+
+    .nutrilab-border { border: 1px solid #FF7B6E !important; -webkit-print-color-adjust: exact; }
+    .orange-c { color: #FF7B6E !important; -webkit-print-color-adjust: exact; }
+    .marg { margin:4px 0px; }
+    .table > tbody > tr > td {
+        padding: 3px 5px 3px 5px !important;
+        border: 1px solid #FF7B6E !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 5pt !important;
+    }
+    .table > thead > tr > th {
+        border: 1px solid #FF7B6E !important;
+        background-color:#FF7B6E !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        padding:3px 7px !important;
+    }
+
+    .address { margin-top:20px; padding:0px 25px !important; }
+    .address-g { margin-top:15px !important; }
+    .address .img-responsive{ max-width:100% !important; margin-left:10px; }
+    .address-g .img-responsive{ max-width:54% !important; }
+    .address .col-left{ padding-right:5px !important;}
+    .address .col-right{ padding-left:5px !important;}
+
+    /****************
+     ROTULO
+    *****************/
+
+    .rotulo-header .titulo{
+        text-align: center;
+        text-transform: uppercase;
+        font-style: italic;
+        font-weight: bold;
+        font-size: 7pt !important;
+        padding:3px 3px;
+        color: white !important;
+        background-color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact;
+    }
+    .rotulo-header{ border:1px solid #FF7B6E; margin:8px 0px !important; }
+    .rotulo-header p b{ margin-right:5px; }
+    .rotulo-header p{
+        font-size: 7pt !important;
+        margin:0px 5px !important;
+        padding:0px 0px 0px 0px;
+        line-height: 1.5em;
+        border-bottom:1px solid #ccc;
+    }
+    .rotulo-header p:last-child{
+        margin-bottom:10px;
+    }
+
+    .rotulo-block{ border:1px solid #FF7B6E; margin:5px 0px; }
+    .rotulo-block p{
+        padding:1px 5px;
+        margin:0px;
+        border-bottom:1px solid #ccc;
+        font-size: 6pt !important;
+    }
+    .rotulo-block .img-responsive{ max-width:50% !important; margin:5px auto !important; }
+    .grande .img-responsive{ max-width:30% !important; margin:5px auto; }
+
+    .rotulo-condicion p{
+        font-size:9pt !important;
+        color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact !important;
+        margin-bottom:5px !important;
+    }
+
+    .grande p{
+        font-size:9pt !important;
+        color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact !important;
+        margin-bottom:3px !important;
+    }
+
+    .rotulo-footer{ margin: 0px 0px 15px 0px !important;background-color:#FF7B6E; color: white; }
+    .rotulo-footer p{ padding: 3px;margin: 0px; color:white; font-size: 7pt; }
+
+}
+
+@media print and (orientation: landscape) {
+
+    body { flex-direction: row; }
+    body.big .container{ max-width: 90%; width: 90%; padding:0px 0px !important; }
+
+    .list-group-item { padding: 3px 7px 3px 7px !important; }
+
+    .nutrilab-color {
+        color: white !important;
+        background-color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact;
+    }
+
+    address { margin-bottom: 0px;}
+
+    .nutrilab-border { border: 1px solid #FF7B6E !important; -webkit-print-color-adjust: exact; }
+    .orange-c { color: #FF7B6E !important; -webkit-print-color-adjust: exact; }
+    .marg { margin:5px 0px; }
+
+    .table > tbody > tr > td {
+        padding: 5px 5px !important;
+        border: 1px solid #FF7B6E !important;
+        -webkit-print-color-adjust: exact !important;
+        font-size: 8pt !important;
+    }
+
+    .table > thead > tr > th {
+        font-size: 11pt !important;
+        border: 1px solid #FF7B6E !important;
+        background-color:#FF7B6E !important;
+        color: white !important;
+        -webkit-print-color-adjust: exact !important;
+        padding:7px 10px !important;
+    }
+
+    .address { padding:0px 50px !important; }
+    .address .img-responsive{ max-width:75% !important; margin-left:10px; }
+    .address .col-left{ padding-right:10px !important;}
+    .address .col-right{ padding-left:10px !important;}
+    .big .address { margin-top:20px; padding:0px 15px !important; }
+
+    /****************
+     ROTULO
+    *****************/
+
+    .rotulo-header .titulo{
+        text-align: center;
+        text-transform: uppercase;
+        font-style: italic;
+        font-weight: bold;
+        font-size: 11pt !important;
+        padding:7px auto;
+        color: white !important;
+        background-color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact;
+    }
+    .rotulo-header{ border:1px solid #FF7B6E; margin:8px 0px !important; }
+    .rotulo-header p b{ margin-right:5px; }
+    .rotulo-header p{
+        font-size: 10pt !important;
+        margin:0px 5px !important;
+        padding:0px 0px 0px 0px;
+        line-height: 1.5em;
+        border-bottom:1px solid #ccc;
+    }
+    .rotulo-header p:last-child{
+        margin-bottom:10px;
+    }
+
+    .rotulo-block{ border:1px solid #FF7B6E; margin:5px 0px; }
+    .rotulo-block p{
+        padding:5px 7px;
+        margin:0px;
+        border-bottom:1px solid #ccc;
+        font-size: 8pt !important;
+        line-height: 1.3em;
+    }
+    .rotulo-block .img-responsive{ max-width:50% !important; margin:5px auto !important; }
+
+    .rotulo-condicion p{
+        font-size:11pt !important;
+        color: rgb(255, 123, 110) !important;
+        -webkit-print-color-adjust: exact !important;
+        margin-bottom:7px !important;
+        margin-top:7px !important;
+    }
+
+    .rotulo-footer{ margin: 0px 0px 0px 0px !important;background-color:#FF7B6E; color: white; }
+    .rotulo-footer p{ padding: 5px;margin: 0px; color:white; font-size: 10pt; }
+}

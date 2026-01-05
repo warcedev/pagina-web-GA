@@ -1,0 +1,475 @@
+/*MEDIA QUERIES ------------------------------------------------------------
+
+=========================================
+
+1. SMALL DEVICES 576 PX OR WIDER ----- 
+2. MEDIUM DEVICES 768 PX OR WIDER ----
+3. LARGE DEVICES 992 PX OR WIDER -----
+4. EXTRA LARGE DEVICES 1200 PX
+   OR WIDER --------------------------
+5. SMALL DEVICES LESS THAN 768 PX ----
+6. MEDIUM DEVICES LESS THAN
+   992 PX ----------------------------
+7. LARGE DEVICES LESS THAN 1200 PX  --
+
+=========================================
+
+-- WIDER ------------------------------------------------------------------
+
+   1. Small devices (landscape phones, 576px or wider --------------------*/
+@media (min-width: 576px){
+
+	.modal-dialog {
+	    max-width: 546px !important;
+	    margin: 1.75rem auto;
+	}
+
+	section#internas .grupo h1{
+		color: #f3b631;
+		margin: 20px 0 0;
+		font: bold 19px 'MetaPro';
+	}
+
+	section#internas .grupo h2{
+		font: normal 16px 'MetaPro';
+	}
+}
+
+/* 2. Medium Devices (tablets, 768px or wider) ---------------------------*/
+@media (min-width: 768px){
+	section#internas .grupo  a.fas{
+		color: #999;
+		font-size: 25px;
+	}
+
+	section#internas .grupo  a.fas:hover{
+		text-decoration: none;
+	}
+
+	section#internas .grupo h1{
+		font: bold 16px 'MetaPro';
+	}
+
+	.modal-xl {
+	    max-width: 738px !important;
+	}
+
+	.inner-container{ width: 90%; }
+}
+
+/* 3. Large devices (desktops, 992px or wider) ---------------------------*/
+@media (min-width: 992px){
+	.mg-top-bar{
+		padding: 5px 0;
+		margin-left: 194px;
+	}
+
+	#mainNav {
+		padding: 20px 0;
+		margin: 30px 0 0;
+		-webkit-transition: padding-top .3s,padding-bottom .3s;
+		transition: padding-top .3s,padding-bottom .3s;
+		border: none;
+		background-color: transparent;
+		z-index: 1050;
+	}
+
+	#mainNav.bg-ga {
+		margin: 0!important;
+		padding: 20px 0 !important;
+		background-color: #62625f;
+	    border-bottom: 5px solid #f3b631;
+	}
+
+	#mainNav.bg-ga .mg-menu{
+		margin: 0;
+	}
+
+	#mainNav.bg-ga .navbar-brand{
+		display: block;
+		padding: 0;
+		margin: 0 90px 0 0; 
+	}
+
+	#mainNav .mg-menu{
+		margin-left: 207px;
+	}
+
+	#mainNav.goTop .mg-menu{
+		margin-left: 50px;
+	}
+
+	#mainNav .navbar-brand{
+		display: none;
+	}
+
+	#mainNav.navbar-light .navbar-nav .nav-link:hover{
+		/* background: rgba(0,0,0);	*/
+		color:rgba(0,0,0);
+	}
+
+	#mainNav.bg-ga.navbar-light .navbar-nav .nav-link:hover{
+		background: rgba(255,255,255,0.09);
+	}
+	
+	.navbar-light .navbar-nav .nav-item {
+	    padding: 0 8.4px;
+	}
+
+	.maps img{
+		width: 150px;
+	}
+
+
+	#contador [class*="col"]{
+		padding: 40px 0;
+	}
+
+	section#contador{
+		padding: 0;
+		background: #c0bec0 none;
+	}
+
+	.numscroller{
+		font-family: 'MetaPro';
+		font-size: 40px;
+	    font-weight: 800;
+	    line-height: 1.2307;
+	    border: none;
+	    color: #f4b718;
+	    background: 0 0;
+	}
+
+	.sobre-founders{
+		margin-bottom: 30px;
+	}
+
+	section#contacto textarea {
+	    font-size: 18px;
+		font-weight: bold;
+		color:#999;
+	    padding: 10px;
+	}
+
+	section#contacto input{
+		padding: 17px 20px;
+		font-size: 18px;
+	}
+
+	section#contacto .btn-enviar {
+	    background: #f3b631;
+	    font-size: 28px;
+	    font-family: 'MetaPro';
+	    font-weight: bold;
+	    text-transform: uppercase;
+	    margin: 0 0 49px;
+		color:#1d1e1d;
+		border-radius: 5px;
+	}
+
+	div#quehacemos{
+		background: #fff url('../img/quehacemos.jpg') no-repeat right center;
+		background-size: cover;
+	}
+
+	.on{
+		margin-top: -120px !important;
+	}
+
+	section#internas .grupo{
+		padding-bottom: 40px;
+	}
+
+	section#founders h1.nombres{
+		/*font: 900 16px "MetaPro";*/
+		font: normal 16px "MetaPro";
+		letter-spacing: 0.05rem;
+	}
+
+	.modal-xl {
+	    max-width: 962px !important;
+	}
+
+	.inner-container{ width: 80%; }
+}
+
+/* 4. Extra large devices (large desktops, 1200px or wider) --------------*/
+@media (min-width: 1200px){
+	.navbar-light .navbar-nav .nav-item {
+	    padding: 0 23.4px;
+	}
+
+	.maps img{
+		width: 200px;
+	}
+
+	#contador [class*="col"]{
+		padding: 60px 0;
+	}
+
+	section#contador{
+		position: relative;
+		padding: 0;
+		/*background: #c0bec0 url('../img/blend-2.png') repeat-y right;*/
+	}
+
+	.numscroller{
+		font-size: 50px;
+	}
+
+	.sobre-founders{
+		margin-bottom: 0
+	}
+
+	.on{
+		margin-top: -120px !important;
+	}
+
+	section#internas h1.nombres{
+		font: 900 19px "MetaPro";
+	}
+
+	.modal-xl {
+	    max-width: 1140px !important;
+	}
+
+	.inner-container{ width: 60%; }
+}
+
+/* LESS THAN ---------------------------------------------------------------
+
+   5. Extra Small Devices (portrait phones, less 576px) ------------------*/
+@media (max-width: 575.98px) {
+	section#internas .grupo h1{
+		color: #f3b631;
+		margin: 20px 0 0;
+		font: bold 19px 'MetaPro';
+	}
+}
+
+/* 6. Small devices (landscape phones, less than 768px) ------------------*/
+@media (max-width: 767.98px) {
+	.mg-top-bar{
+		padding: 5px 0;
+		font-size: 12px;
+	}
+
+	#mainNav {
+		margin: 28px 0 0;
+	}
+
+	#mainNav.bg-ga {
+		margin: 0;
+	    background-color: #62625f;
+	}
+
+
+	.legends h1 span {
+	    font-size: 17px;
+	}
+
+	.maps{
+		left: 50%;
+   		margin-left: -50px;
+	}
+
+	.maps img{
+		width: 100px;
+	}
+
+	section {
+	    padding: 38px;
+	}
+
+	#contador [class*="col"]{
+		-webkit-box-shadow: inset 0px 20px 50px -24px rgba(0,0,0,0.62);
+		box-shadow: inset 0 20px 50px -24px rgba(0,0,0,0.62);
+		padding: 30px 0;
+	}
+
+	.numscroller{
+		font-size: 65px !important;
+	}
+
+	.desc {
+	    font-size: 20px;
+	}
+
+	img.sobre-empresa{
+		margin-bottom: 30px;
+	}
+
+	section#founders p {
+	    margin-bottom: 50px;
+	}
+
+	section#contacto textarea {
+	    font-size: 25px;
+	    padding: 10px;
+	}
+
+
+	section#contacto input{
+		padding: 20px;
+		font-size: 25px;
+	}
+
+	.text-sm-center{
+		text-align: center !important;
+	}
+
+	section#contacto input, section#contacto textarea{
+		font-size: 20px !important;
+	}
+
+	section#founders h1.nombres{
+		font-size: 25px !important;
+	}
+
+	section#internas .grupo  a.fas{
+		color: #999;
+		font-size: 25px;
+	}
+	.inner-container{ width: 90%; }
+}
+
+/* 7. Medium devices (tablets, less than 992px) --------------------------*/
+@media (max-width: 991.98px) {
+	.mg-top-bar{
+		padding: 5px 0;
+		font-size: 12px;
+	}
+
+	#mainNav {
+		margin: 28px 0 0;
+	}
+
+	#mainNav.bg-ga {
+		margin: 0;
+	    background-color: #62625f;
+	    border-bottom: 5px solid #f3b631;
+	}
+
+	#mainNav ul.navbar-nav {
+		margin: 20px 0 0;
+		background: #62625f;
+	}
+
+	#mainNav ul.navbar-nav li {
+		padding: 0;
+	}
+
+	#mainNav ul.navbar-nav a.nav-link:hover {
+		background: rgba(255,255,255,0.09);
+		padding: 8px 12px;
+	}
+
+	#mainNav.bg-ga ul.navbar-nav a.nav-link:hover {
+		background: rgba(255,255,255,0.09);
+		padding: 8px 12px;
+	}
+
+	.legends{
+		top: 40%;
+	}
+
+	.maps img{
+		width: 150px;
+	}
+
+
+	#contador [class*="col"]{
+		padding: 30px 0;
+	}
+
+	section#contador{
+		padding: 0;
+		background: #c0bec0;
+		background-image: none;
+	}
+
+	.numscroller{
+		font-family: 'MetaPro';
+		font-size: 32px;
+	    font-weight: 800;
+	    line-height: 1.2307;
+	    border: none;
+	    color: #edc701;
+	    background: 0 0;
+	}
+
+	.desc {
+	    font-size: 16px;
+	}
+
+	.sobre-founders{
+		margin-bottom: 30px;
+	}
+
+	section#contacto input, section#contacto textarea {
+		padding: 15px 20px;
+		font-size: 27px;
+	}
+
+	section#contacto .btn-enviar {
+		margin: 0 0 60px 0;
+	    background: #edc701;
+	    font-size: 20px;
+	    font-family: 'MetaPro';
+	    font-weight: bold;
+	    text-transform: uppercase;
+	}
+
+	.on{
+		margin-top: -100px !important;
+	}
+
+	.legends-internas{
+		padding: 114px 0px 45px
+	}
+
+	section#founders h1.nombres{
+		margin: 5px 0 10px;
+		font-size: 20px;
+	}
+
+	section#founders h2.cargo{
+		font-size: 16px;
+	}
+
+	section#internas .grupo{
+		padding-bottom: 40px;
+	}
+}
+
+/* 8. Large devices (desktops, less than 1200px --------------------------*/
+@media (max-width: 1199.98px){
+
+	section#founders button{
+		margin: 50px 0 0;
+	}
+
+	section#contacto {
+	    border-top: 10px solid #585854;
+	    padding: 60px 0 0;
+	}
+
+	.iframe-responsive{
+		width: 100% !important;
+		height: 300px !important;
+		border: 5px solid black !important;
+	}
+
+	.pd-100{
+		padding: 0 !important;
+	}
+
+	.mb-fix{ margin-bottom:170px; }
+}
+
+@media all and (min-width: 992px) {
+	.navbar .nav-item .dropdown-menu{ display: none; }
+	.navbar .nav-item:hover .nav-link{ color:black !important; }
+	.navbar .nav-item:hover .dropdown-menu{ display: block; }
+	.navbar .nav-item .dropdown-menu{ margin-top:0; margin-left: 23.4px; }
+}
